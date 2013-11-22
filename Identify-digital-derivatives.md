@@ -15,7 +15,8 @@ Given the set of Digital Objects, there is a need to look for complete sets of o
 * "GTW_brosnan_b106_e0n01_2.jpg"
 * "GTW_brosnan_b106_e0n01_3.jpg"
 * "Thumbs.db"
-The “Digital Derivatives” rule will help perform this function.
+
+### The “Digital Derivatives” rule will help perform this function.
 ![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i1.png) 
 
 ## Default Match Rule
