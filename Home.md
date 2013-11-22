@@ -15,7 +15,7 @@ The File Analyzer was originally developed at the National Archives and Records 
 Desktop Application written in Java
 
 What does it do?
-* Scans a file system and performs an action on files
+* Scans a file system and performs a [[file test]] action on files
 * Imports a file, and performs an action on records
 * Presents summary results
 * Results Merging
