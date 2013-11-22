@@ -30,25 +30,15 @@ Customizable
 * Easy to add additional rules to the application to implement local business rules
 * Same UI for all tasks
 
-
-### New Features
-[[New Features]]
-
-### File Analyzer Stories - how it is being used
-[[File Analyzer Stories]]
-
 ## File Analyzer Components
 * [[Core Package]] - requires only Java
 * [[Demo Package]] - integrated with Apache Tika (for metadata extraction) and BagIt
 * [[DSpace Package]] - automation of [DSpace](http://www.dspace.org) ingestion tasks
 
-## Installation instructions
-
-## User Interface Overview
-[[User Interface Overview]]
-
-# Command Line Execution
-
-## File Search
-
-## File Import
+## More Information
+* [[Installation instructions]]
+* [[File Analyzer Stories]]
+* [[Latest Features]]
+* [[User Interface Overview]]
+* [[Command Line Interface]]
+* [[Coding New Rules]]
