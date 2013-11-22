@@ -1,4 +1,4 @@
-`The file analyzer can be invoked from a command line.  
+The file analyzer can be invoked from a command line.  
 java -classpath "fileAnalyzer.jar" gov.nara.nwts.ftapp.BatchAnalyzer -help
 Usage:
         BatchAnalyzer [-options] [-root rootdir] [-outfile outfile] filetest
@@ -63,4 +63,3 @@ importer
                 SEMI                    Import Semicolon-Separated File
                 LIST                    File List Importer
                 Parse                   Parser
-`
