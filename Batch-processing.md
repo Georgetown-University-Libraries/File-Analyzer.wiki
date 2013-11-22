@@ -1,4 +1,4 @@
-_(This feature has not be utilize for some time.  The documentation is a bit dated.)_
+**_(This feature has not be utilize for some time.  The documentation is a bit dated.)_**
 
 Power users of the File Analyzer can schedule a batch of similar tasks to be performed against multiple directories.  Click “Enable Batch Processing” from the main menu to activate this feature.
 
