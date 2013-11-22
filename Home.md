@@ -1,20 +1,14 @@
 ## Purpose of the File Analyzer
 
-Automate simple, file-based operations
-
-* Example: count files by type
-* Example: test file naming conventions
-
-Assemble a toolkit of tasks a user can perform
+The File Analyzer is a general purpose desktop (and command line) tool designed to automate simple, file-based operations.  The File Analyzer assembles a toolkit of tasks a user can perform
 
 * Present tasks in a simple User Interface
 * Reduce learning curve when deploying a new task
 * New tasks are easy for a user to locate
 
-Modular code
+New File Analyzer rules can be written quickly and easily (I hope) to automate new tasks.
 
-* Easy to deploy new code
-* Easy (I hope) to share code
+The File Analyzer was originally developed at the National Archives and Records Administration.  The Georgetown University Libraries are maintaining the newest version of this application.
 
 ## What is the File Analyzer?
 
@@ -29,6 +23,8 @@ What does it do?
 Customizable
 * Easy to add additional rules to the application to implement local business rules
 * Same UI for all tasks
+
+A command-line interface is also available to automate tasks that are run frequently.
 
 ## File Analyzer Components
 * [[Core Package]] - requires only Java
