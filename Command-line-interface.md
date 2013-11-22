@@ -1,3 +1,5 @@
+**_(This feature has not be utilize for some time.  The documentation is a bit dated.)_**
+
 The file analyzer can be invoked from a command line.  
 `java -classpath "fileAnalyzer.jar" gov.nara.nwts.ftapp.BatchAnalyzer -help`
 <pre>
