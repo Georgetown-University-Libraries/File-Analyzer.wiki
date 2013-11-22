@@ -11,5 +11,7 @@ This rule has currently been hard-coded to match the conventions provided by our
 * digital file name
 ![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/VendorCheck/i4.png)
 ![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/VendorCheck/i5.png)
+
 ## Step 3: compare the values
+
 ![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/VendorCheck/i6.png)
