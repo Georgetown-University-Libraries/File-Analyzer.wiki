@@ -1,7 +1,7 @@
 ## Main Branch
 * [[Counter Compliant Reports]]
 * Digitization Tools
-**  BagIt Automation
+* *  BagIt Automation
 * Identify Digital Derivatives (find groups of items sharing a common base file name)
 * Read checksums from individual checksum files
 
