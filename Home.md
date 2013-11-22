@@ -40,7 +40,7 @@ Customizable
 ## File Analyzer Components
 * [[Core Package]] - requires only Java
 * [[Demo Package]] - integrated with Apache Tika (for metadata extraction) and BagIt
-* [[DSpace Package]] - automation of [DSpace](www.dspace.org) ingestion tasks
+* [[DSpace Package]] - automation of [DSpace](http://www.dspace.org) ingestion tasks
 
 ## Installation instructions
 
