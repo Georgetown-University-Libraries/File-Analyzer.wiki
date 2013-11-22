@@ -1,0 +1,7 @@
+The File Analyzer Tool walks a directory tree and performs a "File Test" on each file that is encountered.  The application framework allows new File Tests to be quickly developed and deployed into the application.  The results of each File Test are compiled into a table that summarizes the results of the analysis.
+ 
+A File Test is a simple set of actions that are performed upon a single file such as filename validation, file size statistical analysis, checksum calculation, file type extraction.  Depending on the action, the content of the file may or may not be read.  Each File Test is configured with filters that determine which files will be processed by the File Test (i.e. only image files).
+ 
+Each File Test will generate a table of results.  The number of columns and the definition of the columns will vary from test to test.  For example, a file type analysis will report the file extension and the number of files discovered with that extension.  The checksum file tests will report the name of a file and the checksum string associated with that file.
+ 
+The File Analyzer tool can be run as a GUI in which the results are displayed in a table. The File Analyzer can also be run in batch mode.  In batch mode, the results will be written to a tab-separated file.  The GUI version of the application allows the results of multiple executions to be merged.  The merged information can be filtered to display matching values and mismatched values.
