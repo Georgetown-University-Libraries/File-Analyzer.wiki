@@ -30,7 +30,9 @@ Replacement:
 * pull the contents that match the first parentheses group
 File Extensions Required: .tif,.jpg
 * look for tif files and jpg files
-Note that the following results are not very helpful because the derivatives are not grouped together.![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i2.png)
+Note that the following results are not very helpful because the derivatives are not grouped together.
+
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i2.png)
 
 ## Customized Match Rule
 ![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i3.png)
