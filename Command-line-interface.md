@@ -47,8 +47,8 @@ Press any key to continue . . .
 </pre>
 
 The import function can also be invoked from the command line.
-java -classpath "fileAnalyzer.jar" gov.nara.nwts.ftapp.BatchImporter -help
-
+`java -classpath "fileAnalyzer.jar" gov.nara.nwts.ftapp.BatchImporter -help`
+<pre>
 Usage:
         BatchImporter [-options] -infile inputfile importer
 
@@ -65,4 +65,4 @@ importer
                 SEMI                    Import Semicolon-Separated File
                 LIST                    File List Importer
                 Parse                   Parser
-`
+</pre>
