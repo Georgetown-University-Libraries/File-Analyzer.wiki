@@ -37,4 +37,5 @@ A command-line interface is also available to automate tasks that are run freque
 * [[Latest Features]]
 * [[User Interface Overview]]
 * [[Command Line Interface]]
+* [[Batch Processing]]
 * [[Coding New Rules]]
