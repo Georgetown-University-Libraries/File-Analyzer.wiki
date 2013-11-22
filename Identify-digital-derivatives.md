@@ -1,4 +1,4 @@
-Given the set of Digital Objects, there is a need to look for complete sets of objects.
+Given the set of Digital Objects, there is a need to look for complete sets of objects. 
 * "GTW_brosnan_b106_e0008_1.tif"
 * "GTW_brosnan_b106_e0008_2.jpg"
 * "GTW_brosnan_b106_e0008_3.jpg"
