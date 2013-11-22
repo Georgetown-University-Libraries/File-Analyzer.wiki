@@ -3,6 +3,8 @@ TBD
 
 [[New Features]]
 
+[[File Analyzer Stories]]
+
 # Installation instructions
 
 # User Interface Overview
@@ -26,3 +28,9 @@ TBD
 ### Filtering
 
 ### Export
+
+# Command Line Execution
+
+## File Search
+
+## File Import
