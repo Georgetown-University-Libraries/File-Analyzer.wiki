@@ -1,4 +1,4 @@
-# Purpose of the File Analyzer
+## Purpose of the File Analyzer
 
 Automate simple, file-based operations
 
@@ -16,13 +16,15 @@ Modular code
 * Easy to deploy new code
 * Easy (I hope) to share code
 
+### New Features
 [[New Features]]
 
+### File Analyzer Stories - how it is being used
 [[File Analyzer Stories]]
 
-# Installation instructions
+## Installation instructions
 
-# User Interface Overview
+## User Interface Overview
 [[User Interface Overview]]
 
 # Command Line Execution
