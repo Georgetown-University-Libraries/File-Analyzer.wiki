@@ -8,5 +8,5 @@ Features Recently added to the File Analyzer
 * [[Identify Digital Derivatives]] (find groups of items sharing a common base file name)
 * [[Read checksum files]] 
 
-## Brach: Java7_LinuxLinks
+## Branch: Java7_LinuxLinks
 This branch requires Java7.  The DSpace Ingest Folder create function will create symlinks (or shortcuts) to files rather than moving files/copying files.  This feature is only suitable when running directly on the server where the ingest will take place.
