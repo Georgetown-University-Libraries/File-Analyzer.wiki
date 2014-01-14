@@ -11,7 +11,7 @@ The tasks that have been written into the File Analyzer code base have been opti
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide2.JPG)
 
-### The File Analyzer can scan your files and perform a [[FileTest]] on each file
+### The File Analyzer can scan your files and perform a [[File Test Rule]] on each file
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide3.JPG)
 
@@ -23,7 +23,7 @@ The tasks that have been written into the File Analyzer code base have been opti
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide5.JPG)
 
-### The File Analyzer can apply an [[Import Rule]] against every record and generate a reprt
+### The File Analyzer can apply an [[File Import Rule]] against every record and generate a reprt
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide6.JPG)
 
