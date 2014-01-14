@@ -56,18 +56,7 @@ The File Analyzer provides a common interface for simple automation of tasks.
 
 New File Analyzer rules can be written quickly and easily.
 
-
-## File Analyzer Stories
-The File Analyzer was originally developed at the National Archives and Records Administration as a part of the 1940 Census Digitization project.  The Georgetown University Libraries are maintaining the newest version of this application.
-
-* * [[DSpace Institutional Repository Ingest]] Screenshots
-
-### Validation of Counter-Compliant E-Resources Reports
-
-* [[Counter Compliant Reports]]
-* Digitization Support: 
-** [[BagIt Automation]], [[Identify Digital Derivatives]], [[Read checksum files]] 
-* [[File Analyzer Uses: Georgetown University]]
+Read [[File Analyzer Stories]] describing the problems that have been solved with the application.
 
 ## File Analyzer Components
 The File Analyzer code base is broken into multiple modules containing different levels of functionality.
