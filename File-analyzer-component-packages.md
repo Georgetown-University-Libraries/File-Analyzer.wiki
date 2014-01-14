@@ -1,6 +1,6 @@
 The File Analyzer code base is broken into multiple modules containing different levels of functionality.
 
-### [[Core Package]] - requires only Java
+### Core Package - requires only Java
 The Core package contains [[File Test Rule]]s and [[File Import Rule]]s
 * with general applicability to multiple institutions
 * that do not depend on libraries other than the core java libraries
