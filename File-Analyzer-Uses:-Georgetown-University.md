@@ -1,21 +1,6 @@
 ![Georgetown University Library](http://www.library.georgetown.edu/sites/default/files/library-logo.png)
 
-The following rules that are included in the File Analyzer Code Base
-
-### Institutional Repository Ingest Automation
-
-[DigitalGeorgetown](https://repository.library.georgetown.edu/) is the institutional repository of Georgetown University.  DigitalGeorgetown is built upon [DSpace](http://dspace.org/), and open-source repository platform.  The [Georgetown University Library](library.georgetown.edu) has automated a number of ingest workflows for this repository.
-
-* [[DSpace Institutional Repository Ingest]] Screenshots
-
-### Validation of Counter-Compliant E-Resources Reports
-
-* [[Counter Compliant Reports]]
-
-### Digitization Workflows
-* [[BagIt Automation]]
-* [[Identify Digital Derivatives]] (find groups of items sharing a common base file name)
-* [[Read checksum files]] 
+[DigitalGeorgetown](https://repository.library.georgetown.edu/) is the institutional repository of Georgetown University.  DigitalGeorgetown is built upon [DSpace](http://dspace.org/), and open-source repository platform.  The [Georgetown University Library](library.georgetown.edu) has automated a number of ingest workflows for this repository.  Georgetown enhanced the [[DSpace Institutional Repository Ingest]] rules to apply DigitalGeorgetown metadata standards on ingest.
 
 ## University-specific implementations 
 Note that the following rules are not distributed with the File Analyzer code base.
