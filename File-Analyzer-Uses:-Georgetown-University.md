@@ -1,4 +1,4 @@
-# Rules that are included in the File Analyzer Code Base
+The following rules that are included in the File Analyzer Code Base
 
 ## Institutional Repository Ingest Automation
 
@@ -10,7 +10,8 @@
 
 * [[Counter Compliant Reports]]
 
-# University-specific implementations (not distributed with the File Analyzer code base)
+# University-specific implementations 
+Note that the following rules are not distributed with the File Analyzer code base.
 
 ## Patron File Processing
 This rule applies library specific business rules to patron files when importing and exporting data from the ILS (integrated library system). 
