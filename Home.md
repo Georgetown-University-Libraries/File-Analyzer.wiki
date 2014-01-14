@@ -65,7 +65,8 @@ The File Analyzer was originally developed at the National Archives and Records 
 ### Validation of Counter-Compliant E-Resources Reports
 
 * [[Counter Compliant Reports]]
-* Digitization Support: [[BagIt Automation]], [[Identify Digital Derivatives]], [[Read checksum files]] 
+* Digitization Support: 
+** [[BagIt Automation]], [[Identify Digital Derivatives]], [[Read checksum files]] 
 * [[File Analyzer Uses: Georgetown University]]
 
 ## File Analyzer Components
