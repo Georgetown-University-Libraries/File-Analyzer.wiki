@@ -1,5 +1,3 @@
-# DSpace/Institutional Repository Ingest Automation
-
 [DSpace](http://dspace.org/) is an open-source repository platform.  The File Analyzer contains a number of rules to automate the ingestion of resources into DSpace.
 
 ## Create Ingest Inventory
