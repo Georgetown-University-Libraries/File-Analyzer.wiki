@@ -31,15 +31,6 @@ The tasks that have been written into the File Analyzer code base have been opti
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide7.JPG)
 
-## What are the benefits of the File Analyzer? 
-* Present tasks in a simple User Interface
-* Reduce learning curve when deploying a new task
-* New tasks are easy for a user to locate
-
-New File Analyzer rules can be written quickly and easily (I hope) to automate new tasks.
-
-The File Analyzer was originally developed at the National Archives and Records Administration.  The Georgetown University Libraries are maintaining the newest version of this application.
-
 ## What is the File Analyzer?
 
 Desktop Application written in Java
@@ -56,10 +47,25 @@ Customizable
 
 A command-line interface is also available to automate tasks that are run frequently.
 
+## Benefits of the File Analyzer? 
+The File Analyzer provides a common interface for simple automation of tasks.
+
+* Present tasks in a simple User Interface
+* Reduce learning curve when deploying a new task
+* New tasks are easy for a user to locate
+
+New File Analyzer rules can be written quickly and easily.
+
+The File Analyzer was originally developed at the National Archives and Records Administration.  The Georgetown University Libraries are maintaining the newest version of this application.
+
 ## File Analyzer Components
+The File Analyzer code base is broken into multiple modules containing different levels of functionality.
+
 * [[Core Package]] - requires only Java
 * [[Demo Package]] - integrated with Apache Tika (for metadata extraction) and BagIt
 * [[DSpace Package]] - automation of [DSpace](http://www.dspace.org) ingestion tasks
+
+An institution can create their own module containing highly customized rules.
 
 ## More Information
 * [[Installation instructions]]
