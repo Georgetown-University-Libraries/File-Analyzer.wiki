@@ -58,16 +58,8 @@ New File Analyzer rules can be written quickly and easily.
 
 Read [[File Analyzer Stories]] describing the problems that have been solved with the application.
 
-## File Analyzer Components
-The File Analyzer code base is broken into multiple modules containing different levels of functionality.
-
-* [[Core Package]] - requires only Java
-* [[Demo Package]] - integrated with Apache Tika (for metadata extraction) and BagIt
-* [[DSpace Package]] - automation of [DSpace](http://www.dspace.org) ingestion tasks
-
-An institution can create their own module containing highly customized rules.
-
 ## More Information
+* [[File Analyzer Component Packages]]
 * [[Installation instructions]]
 * [[File Analyzer Stories]]
 * [[Latest Features]]
