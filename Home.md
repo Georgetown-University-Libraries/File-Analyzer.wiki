@@ -60,7 +60,7 @@ New File Analyzer rules can be written quickly and easily.
 ## File Analyzer Stories
 The File Analyzer was originally developed at the National Archives and Records Administration as a part of the 1940 Census Digitization project.  The Georgetown University Libraries are maintaining the newest version of this application.
 
-* [[File Analyzer Uses at Georgetown University]]
+* [[File Analyzer Uses: Georgetown University]]
 
 ## File Analyzer Components
 The File Analyzer code base is broken into multiple modules containing different levels of functionality.
