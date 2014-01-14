@@ -1,3 +1,4 @@
+<iframe src="https://docs.google.com/presentation/d/1hqbusyuNcsphFeAmsNuI3120c4iQqBycB9n7RQ6txdA/embed?start=false&loop=false&delayms=3000" frameborder="0" width="960" height="749" allowfullscreen="true" mozallowfullscreen="true" webkitallowfullscreen="true"></iframe>
 ## Purpose of the File Analyzer
 
 The File Analyzer is a general purpose desktop (and command line) tool designed to automate simple, file-based operations.  The File Analyzer assembles a toolkit of tasks a user can perform
