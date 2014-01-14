@@ -7,7 +7,7 @@ The tasks that have been written into the File Analyzer code base have been opti
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide1.JPG)
 
-### Possible actions that you might need to perform
+### What you might want to do with each file
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide2.JPG)
 
