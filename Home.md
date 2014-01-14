@@ -38,7 +38,7 @@ Desktop Application written in Java
 What does it do?
 * Scans a file system and performs a [[File Test Rule]] on files
 * Imports a file with a [[File Import Rule]], and performs an action on records within the file
-* Presents summary results
+* Presents summary results that can be filtered, sorted, and exported
 * Results Merging
 
 Customizable
