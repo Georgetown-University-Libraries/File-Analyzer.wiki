@@ -1,4 +1,5 @@
 ![Georgetown University Library](http://www.library.georgetown.edu/sites/default/files/library-logo.png)
+
 The following rules that are included in the File Analyzer Code Base
 
 ### Institutional Repository Ingest Automation
