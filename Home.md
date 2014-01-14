@@ -1,7 +1,37 @@
+The File Analyzer is a general purpose desktop (and command line) tool designed to automate simple, file-based operations.  The File Analyzer assembles a toolkit of tasks a user can perform.
+
+The tasks that have been written into the File Analyzer code base have been optimized for use by libraries, archives, and other cultural heritage institutions.
+
 ## Purpose of the File Analyzer
+### Imagine that you have a collection of files spread across multiple directories
 
-The File Analyzer is a general purpose desktop (and command line) tool designed to automate simple, file-based operations.  The File Analyzer assembles a toolkit of tasks a user can perform
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide1.JPG)
 
+### Possible actions that you might need to perform
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide2.JPG)
+
+### The File Analyzer can scan your files and perform a [[FileTest]] on each file
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide3.JPG)
+
+### Imagine instead that you have a single file containing multiple records
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide4.JPG)
+
+### What you might want to do with this file of records
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide5.JPG)
+
+### The File Analyzer can apply an [[Import Rule]] against every record and generate a reprt
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide6.JPG)
+
+### The results of multiple File Analyzer operations can be merged for comparison purposes
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide7.JPG)
+
+## What are the benefits of the File Analyzer? 
 * Present tasks in a simple User Interface
 * Reduce learning curve when deploying a new task
 * New tasks are easy for a user to locate
