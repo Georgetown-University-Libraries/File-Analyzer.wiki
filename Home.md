@@ -68,4 +68,4 @@ Read [[File Analyzer Stories]] describing the problems that have been solved wit
 * [[User Interface Overview]]
 * [[Command Line Interface]]
 * [[Batch Processing]]
-* [[Coding New Rules]]
+* [[Coding new File Test Rules and new File Import Rules]]
