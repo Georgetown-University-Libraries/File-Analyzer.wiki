@@ -8,16 +8,16 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 
 ##Components of a File Test
 ### Name and description: explains the File Test to a user
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT1.JPG)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT1.JPG)
 
 ### Filters: determine the files that the test will operate upon
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT2.JPG)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT2.JPG)
 
 ### Properties: runtime parameters that the user can pass to the File Test
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT3.JPG)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT3.JPG)
 
 ### Result Stats: defines the resulting information that will be displayed to the user (as a table)
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT4.JPG)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT4.JPG)
 
 ### Result Key: defines the unique key value that will be saved for each file (or set of files) that is processed
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT5.JPG)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT5.JPG)
