@@ -55,7 +55,7 @@ An institution can create their own module containing highly customized rules.
 
     }
 
-#### Create an ActionRegistry to register your custom FileTest classes (and to remove default ones)
+#### Create an ActionRegistry to register your custom [[File Test Rule]] classes (and to remove default ones)
     public class GUActionRegistry extends DemoActionRegistry {
     
     private static final long serialVersionUID = 1L;
@@ -71,7 +71,7 @@ An institution can create their own module containing highly customized rules.
 
     }
 
-#### Create an ImporterRegistry to register your Custom Import Rules
+#### Create an ImporterRegistry to register your Custom [[File Import Rule]]s
     public class GUImporterRegistry extends DemoImporterRegistry {
     
     private static final long serialVersionUID = 1L;
