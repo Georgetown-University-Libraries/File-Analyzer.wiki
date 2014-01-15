@@ -26,7 +26,7 @@ OpenRepositories 2013 Presentation
 WRLC (Washington Research Library Consortium) Forum Presentation - Sept 2013
 - https://docs.google.com/presentation/d/1hqbusyuNcsphFeAmsNuI3120c4iQqBycB9n7RQ6txdA/pub?start=false&loop=false&delayms=3000
 
-## Custom Packages
+### Custom Packages
 An institution can create their own module containing highly customized rules.
 
 #### Create Your Own FileAnalyzer
@@ -55,7 +55,7 @@ An institution can create their own module containing highly customized rules.
 
     }
 
-### Create an ActionRegistry to register your custom FileTest classes (and to remove default ones)
+#### Create an ActionRegistry to register your custom FileTest classes (and to remove default ones)
     public class GUActionRegistry extends DemoActionRegistry {
     
     private static final long serialVersionUID = 1L;
@@ -71,7 +71,7 @@ An institution can create their own module containing highly customized rules.
 
     }
 
-### Create an ImporterRegistry to register your Custom Import Rules
+#### Create an ImporterRegistry to register your Custom Import Rules
     public class GUImporterRegistry extends DemoImporterRegistry {
     
     private static final long serialVersionUID = 1L;
