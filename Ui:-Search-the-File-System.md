@@ -1,4 +1,4 @@
-## Criteria - Search the File System
+The **Criteria Tab** is used to Search the File System
 ![File Test Overview](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide3.JPG)
 
 #### The Criteria tab allows a user to apply a rule against a set of files.
