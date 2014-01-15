@@ -149,8 +149,7 @@ In the example displayed above, a checksum is generated on the file using the al
         return getChecksum(f);
     }
 
-Other code
-* Indicate how to handle directories and files (beyond the filter settings)
+### Indicate how to handle directories and files (beyond the filter settings)
 
     public boolean isTestable(File f) {
         return true;
@@ -168,7 +167,7 @@ Other code
         return true;
     }
 
-* Provide an initial task and a summary task if needed
+### Provide an initial task and a summary task (if needed)
 
     @Override public void init() {
         keymap.clear();
@@ -191,7 +190,7 @@ Other code
         }
     }
 
-* Register the FileTest with the File Analyzer
+### Register the FileTest with the File Analyzer
 
     public class ActionRegistry extends Vector<FileTest> {
     
