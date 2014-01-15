@@ -56,4 +56,12 @@ A **Generator** class is defined to create Stats objects that conform to the Sta
 
     }
 
+When a Stats item is needed, the Generator is used to create it.
 
+    public Stats createStats(String key){ 
+    	return Generator.INSTANCE.create(key);
+    }
+
+As Stats objects are produced, they are saved to a TreeMap named **types**.  When the rule is complete, this TreeMap is returned in an an **ActionResult** class.  This class indicated the action that was performed, the time it took to run the task, and the final results.
+
+    return new ActionResult(selectedFile, selectedFile.getName(), this.toString(), details, dt.types, true, timer.getDuration());
