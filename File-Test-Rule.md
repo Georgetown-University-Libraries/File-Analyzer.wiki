@@ -11,7 +11,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT1.jpg)
 
 ``
-{
+
 public class NameChecksum extends DefaultFileTest {
     
     public String toString() {
