@@ -28,19 +28,6 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 ### Filters: determine the files that the test will operate upon
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT2.jpg)
 
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
     public void initFilters() {
         initAllFilters();
     }
@@ -57,27 +44,6 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 ### Properties: runtime parameters that the user can pass to the File Test
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT3.jpg)
 
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
     public static final String ALGORITHM = "Algorithm";
     static enum Algorithm {
         MD5("MD5"),
@@ -102,34 +68,6 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 ### Result Stats: defines the resulting information that will be displayed to the user (as a table)
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT4.jpg)
 
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
     public Stats createStats(String key){ 
         return ChecksumStats.Generator.INSTANCE.create(key);
     }
@@ -173,44 +111,6 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 ### Code the FileTest
 In the example displayed above, a checksum is generated on the file using the algorithm provided by the user.
 
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
-21
-22
-23
-24
-25
-26
-27
-28
-29
-30
-31
-32
-33
-34
-35
-36
-37
     public String getChecksum(File f) {
         Algorithm algorithm = (Algorithm)getProperty(ALGORITHM);
         FileInputStream fis = null;
@@ -252,21 +152,6 @@ In the example displayed above, a checksum is generated on the file using the al
 Other code
 * Indicate how to handle directories and files (beyond the filter settings)
 
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
     public boolean isTestable(File f) {
         return true;
     }
@@ -285,27 +170,6 @@ Other code
 
 * Provide an initial task and a summary task if needed
 
-
-1
-2
-3
-4
-5
-6
-7
-8
-9
-10
-11
-12
-13
-14
-15
-16
-17
-18
-19
-20
     @Override public void init() {
         keymap.clear();
     }
@@ -327,7 +191,7 @@ Other code
         }
     }
 
-* Register the FileTest
+* Register the FileTest with the File Analyzer
 
     public class ActionRegistry extends Vector<FileTest> {
     
