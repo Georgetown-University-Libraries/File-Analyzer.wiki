@@ -24,6 +24,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
             "You may select from a number of standard checksum algorithms.";
         }
     }
+``
 
 ### Filters: determine the files that the test will operate upon
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT2.jpg)
