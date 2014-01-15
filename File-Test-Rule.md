@@ -5,3 +5,19 @@ A File Test is a simple set of actions that are performed upon a single file suc
 Each File Test will generate a table of results.  The number of columns and the definition of the columns will vary from test to test.  For example, a file type analysis will report the file extension and the number of files discovered with that extension.  The checksum file tests will report the name of a file and the checksum string associated with that file.
  
 The File Analyzer tool can be run as a GUI in which the results are displayed in a table. The File Analyzer can also be run in batch mode.  In batch mode, the results will be written to a tab-separated file.  The GUI version of the application allows the results of multiple executions to be merged.  The merged information can be filtered to display matching values and mismatched values.
+
+##Components of a File Test
+### Name and description: explains the File Test to a user
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT1.JPG)
+
+### Filters: determine the files that the test will operate upon
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT2.JPG)
+
+### Properties: runtime parameters that the user can pass to the File Test
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT3.JPG)
+
+### Result Stats: defines the resulting information that will be displayed to the user (as a table)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT4.JPG)
+
+### Result Key: defines the unique key value that will be saved for each file (or set of files) that is processed
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/FileTest/FT5.JPG)
