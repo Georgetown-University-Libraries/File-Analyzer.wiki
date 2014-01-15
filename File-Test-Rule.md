@@ -29,4 +29,4 @@ Other code
 * Indicate how to handle directories and files (beyond the filter settings)
 * Provide an initial task and a summary task if needed
 
-<script src="https://gist.github.com/terrywbrady/8442822.js"></script>
+[Sample Code](https://gist.github.com/terrywbrady/8442822)
