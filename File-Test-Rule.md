@@ -10,8 +10,8 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 ### Name and description: explains the File Test to a user
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT1.jpg)
 
-``
-  public class NameChecksum extends DefaultFileTest {
+`
+public class NameChecksum extends DefaultFileTest {
     
     public String toString() {
         return "Sort By Checksum";
@@ -24,7 +24,8 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
             "You may select from a number of standard checksum algorithms.";
         }
     }
-``
+}
+`
 
 ### Filters: determine the files that the test will operate upon
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT2.jpg)
