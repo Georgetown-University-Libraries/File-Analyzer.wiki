@@ -32,6 +32,7 @@ The File Analyzer has the ability to validate report data in a CSV file accordin
     }
 
 A **StatsItemConfig** class is created for the StatsItemEnum.
+    
     public static StatsItemConfig details = StatsItemConfig.create(CounterStatsItems.class);
 
 A **Generator** class is defined to create Stats objects that conform to the StatsItemEnum.  The generator class is a singleton class with only one instance named INSTANCE.
