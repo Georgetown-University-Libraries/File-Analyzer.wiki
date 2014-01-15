@@ -1,6 +1,7 @@
 This page describes the use of the File Analyzer.
 
-* [[UI: Search the File System]]
+* [[User Interface: Search the File System]]
+* [[User Interface: View Records within a File]]
 
 ## Import - Analyze records within a single file
 
