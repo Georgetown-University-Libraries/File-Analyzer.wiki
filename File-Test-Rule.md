@@ -21,3 +21,12 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 
 ### Result Key: defines the unique key value that will be saved for each file (or set of files) that is processed
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/FT5.jpg)
+
+### Code the FileTest
+In the example displayed above, a checksum is generated on the file using the algorithm provided by the user.
+
+Other code
+* Indicate how to handle directories and files (beyond the filter settings)
+* Provide an initial task and a summary task if needed
+
+<script src="https://gist.github.com/terrywbrady/8442822.js"></script>
