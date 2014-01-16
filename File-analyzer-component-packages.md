@@ -9,9 +9,20 @@ The Core package contains [[File Test Rule]]s and [[File Import Rule]]s
 This test counts the number of files found by file extension.
 A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
 
-#### 
+#### List Files
 This rule will generate a listing of the full path to every file it finds.
 The purpose of this tool is to generate a file list for import into other applications.
+
+#### List Directories
+This rule will generate a listing of the unique directory names found within a specific directory.
+The purpose of this rule is to generate an tracking list when performing a similar batch process on a collection of directories.
+
+#### Match By Name
+This test reports on file size by name regardless of the directory in which a file name is found.
+
+#### 
+
+
 
 ## Demo Package - integrated with Apache Tika (for metadata extraction) and BagIt
 The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
@@ -90,5 +101,4 @@ An institution can create their own module containing highly customized rules.
     }
 
     }
-
 
