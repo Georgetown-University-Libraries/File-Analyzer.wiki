@@ -87,6 +87,6 @@ See [[Identify digital derivatives]]
 #### Counter Compliance (CSV)
 In the core package, the Counter Compliance tests apply only to text files.  Use the updated version in the Demo package to parse XLSX files as well.
 
-See [[Counter Compliance]]
+See [[Counter compliant reports]]
 
 ## File Import Rules
