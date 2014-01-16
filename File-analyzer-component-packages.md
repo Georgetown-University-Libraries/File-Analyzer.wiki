@@ -15,14 +15,37 @@ A report will be generated listing the number of files found for each extension 
 This rule will generate a listing of the full path to every file it finds.
 The purpose of this tool is to generate a file list for import into other applications.
 
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core2.jpg)
+
 #### List Directories
 This rule will generate a listing of the unique directory names found within a specific directory.
-The purpose of this rule is to generate an tracking list when performing a similar batch process on a collection of directories.
+The purpose of this rule is to generate an tracking list when performing a similar **batch process** on a collection of directories.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core3.jpg)
 
 #### Match By Name
 This test reports on file size by name regardless of the directory in which a file name is found.
 
-#### 
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core4.jpg)
+
+#### Match by Base Name
+This test reports on file size by base name (no extension) regardless of the directory in which a file name is found.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core5.jpg)
+
+#### Sort By Checksum
+This test reports the checksum for a given filename.
+The summary report will identify files with the same checksum value.
+You may select from a number of standard checksum algorithms.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core6.jpg)
+
+
+
+
+
+
+
 
 
 
@@ -31,6 +54,9 @@ The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 * that depend on external libraries
 * may not have applicability to multiple institutions
 * demonstrate how to customize Core code to implement institution-specific business logic
+
+
+
 
 ## DSpace Package - automation of [DSpace](http://www.dspace.org) ingestion tasks
 Georgetown University has successfully automated a number of DSpace ingest tasks using the File Analyzer.
@@ -103,4 +129,3 @@ An institution can create their own module containing highly customized rules.
     }
 
     }
-
