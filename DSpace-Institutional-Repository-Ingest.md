@@ -20,6 +20,8 @@
 
 ## Convert ETD Metadata (in DSpace) to MARC
 
+Using a DSpace metadata export as input, use the following task to generate MARC records.
+
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/dspace/marc1.jpg)
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/dspace/marc2.jpg)
+Marc XML record files will be generated for each item.  A consolidate XML file will be created for the entire collection.
