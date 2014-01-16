@@ -14,8 +14,12 @@
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Stories/Georgetown/ingest4.jpg)
 
 ## Generate DSpace Ingest folders from ProQuest ETD files
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/dspace/etd1.jpg)
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/dspace/etd2.jpg)
 
 ## Convert ETD Metadata (in DSpace) to MARC
 
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/dspace/marc1.jpg)
 
-
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/dspace/marc2.jpg)
