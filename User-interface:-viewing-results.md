@@ -1,3 +1,9 @@
+Return to [[User Interface Overview]]
+
 ## The Result Display Tab
 
+![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uir1.jpg)
+
 ### Exporting Results
+
+![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uir2.jpg)
