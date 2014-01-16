@@ -7,3 +7,5 @@ Return to [[User Interface Overview]]
 ### Exporting Results
 
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uir2.jpg)
+
+Exported results can be re-imported at a later time.  This is particularly useful when you wish to **merge** results.  [[User Interface: Merging Results]]
