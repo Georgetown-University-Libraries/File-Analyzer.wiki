@@ -4,11 +4,11 @@
 
 #### Page Count
 
-Using Apache Tika, count the number of pages in a PDF. 
+Sample code using Apache Tika to count the number of pages in a PDF. 
 
 #### Image Spec
 
-Using Apache Tika, check image technical metadata for conformance to specific size specifications.
+Sample code using Apache Tika to check image technical metadata for conformance to specific size specifications.
 
 #### Create Bag and Validate Bag
 
