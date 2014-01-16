@@ -33,4 +33,4 @@ The properties vary from rule to rule.  Many rules do not require a property to 
 
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uic7.jpg)
 
-For performance reasons, the File Analyzer presumes that directory names will not contain periods.  This assumption may be disabled from the **advanced options** tab.  The advanced options tab provides a mechanism to automatically save the results of each File Test to a delimited file.
+For performance reasons, the File Analyzer presumes that directory names will not contain periods.  This assumption may be disabled from the **advanced options** tab.  The advanced options tab provides a mechanism to automatically save the results of each File Test to a delimited file.  These options should only be needed in very specific circumstances.
