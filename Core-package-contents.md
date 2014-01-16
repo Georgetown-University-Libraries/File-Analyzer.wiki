@@ -82,7 +82,7 @@ This code is provided as an example of how to create a file name validation rout
     }
 
 #### Digital Derivatives
-See [[Digitial Derivatives]]
+See [[Identify digital derivatives]]
 
 #### Counter Compliance (CSV)
 In the core package, the Counter Compliance tests apply only to text files.  Use the updated version in the Demo package to parse XLSX files as well.
