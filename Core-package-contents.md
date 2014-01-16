@@ -35,10 +35,49 @@ You may select from a number of standard checksum algorithms.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core6.jpg)
 
+#### Match by Path
+This test counts the number of items found in a specific directory.  This test will also compute cumulative totals found for each directory that is scanned.
 
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core7.jpg)
 
+#### Count by Type and Directory
+This test counts the number of items found in a specific directory.  This test will also compute cumulative totals found for each directory that is scanned.
 
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core8.jpg)
 
+#### Random Sampling Mil 105E
+This test will return a list of files in random order for QC processing.
+Select the AQL (acceptable quality level) target for your test.  
+This rule will generate a random sample of the appropriate size based on the number of files found.
+See http://en.wikipedia.org/wiki/MIL-STD-105 for an explaination.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core9.jpg)
+
+Using the Filter and Export capabilities of the File Analyzer, a random sampling can be exported for use in a quality control process.
+
+#### Lowercase Test
+This test will check that all files are named with only lowercase characters.
+The File Analzyer can be re-compiled to allow the actual re-name to take place.
+
+This code is provided as an example of how to create a file name validation routine in the File Analyzer.  A robust set of pattern matching can be applied to ensure that a collection of files conform to naming standards.  When files within a driectory should contain a numeric sequence, pattern matching can be performed to ensure that there are no breaks in sequence.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core10.jpg)
+
+    class LowercaseTest extends NameValidationTest {
+
+    public LowercaseTest(FTDriver dt, FileTest nextTest) {
+        super(dt, new ValidPattern("^[^A-Z]*$", false),nextTest, "Lowercase","Lowercase");
+        testPatterns.add(new RenameablePattern(".*", false){
+            public String getMessage(File f, Matcher m) {
+                return "";
+            }
+
+            public File getNewFile(File f, Matcher m) {
+                return new File(f.getParentFile(), f.getName().toLowerCase());
+            }
+            
+        });
+    }
 
 
 
