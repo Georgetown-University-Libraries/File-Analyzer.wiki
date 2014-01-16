@@ -8,6 +8,8 @@ The Import tab allows a user to select a single file to act upon.
 
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uii2.jpg)
 
+If applicable to the selected task, the **Properties** tab will list runtime parameters that should be applied during the import.
+
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uii3.jpg)
 
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uii4.jpg)
