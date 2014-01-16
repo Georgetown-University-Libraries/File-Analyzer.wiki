@@ -8,3 +8,8 @@ This page describes the use of the File Analyzer.
 * [[User Interface: Viewing Task Details]]
 * [[User Interface: Viewing Results]]
 * [[User Interface: Merging and Comparing Results]]
+
+### Batch operations
+_These operations were utilized in an earlier instance of the File Analyzer and have not been exercised in some time.  Some refactoring may be needed to fully utilize these features._
+* Launch multiple tasks from the User Interface to perform [[Batch Processing]]
+
