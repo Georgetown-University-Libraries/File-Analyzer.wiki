@@ -19,7 +19,7 @@ The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 ### DSpace Package - automation of [DSpace](http://www.dspace.org) ingestion tasks
 Georgetown University has successfully automated a number of DSpace ingest tasks using the File Analyzer.
 
-[[DSpace Package Contents]]
+See [[DSpace Institutional Repository Ingest]] for an illustration of these tools
 
 ### DSpace Tools Overview Presentations
 * [Why Bulk Ingest Automation is Needed (Prezi)](http://prezi.com/wridwe2h0d4a/automating-dspace-folder-creation/?kw=view-wridwe2h0d4a&rc=ref-16497460)
