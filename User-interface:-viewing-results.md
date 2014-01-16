@@ -1,3 +1,3 @@
-### Filtering
+## The Result Display Tab
 
-### Export
+### Exporting Results
