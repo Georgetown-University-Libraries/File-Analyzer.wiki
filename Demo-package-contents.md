@@ -16,5 +16,5 @@ See [[Bagit automation]]
 
 #### Counter Compliance Check
 
-See [[Counter compliance reports]]
+See [[Counter compliant reports]]
 
