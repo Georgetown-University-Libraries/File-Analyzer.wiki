@@ -90,3 +90,30 @@ In the core package, the Counter Compliance tests apply only to text files.  Use
 See [[Counter compliant reports]]
 
 ## File Import Rules
+
+#### Import Delimited File
+
+This rule will import a delimited file (comma separated, tab separated, etc).  Please specify the delimiter character to use.
+
+#### Regular Expression Parser
+
+This rule will parse each line of a file and add it to the results table.
+This rule requires an understanding of regular expressions.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/corei1.jpg)
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/corei2.jpg)
+
+#### Count Key
+Count the number of times a key value appears in a file.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/corei3.jpg)
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/corei4.jpg)
+
+#### Counter Compliance - CSV
+
+#### Counter Compliance (CSV)
+In the core package, the Counter Compliance tests apply only to text files.  Use the updated version in the Demo package to parse XLSX files as well.  The Counter Compliance Importer operates on a single file rather than on a collection of files.
+
+See [[Counter compliant reports]]
