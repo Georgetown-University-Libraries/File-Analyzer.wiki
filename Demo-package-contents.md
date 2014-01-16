@@ -2,6 +2,19 @@
 
 ## File Test Rules
 
-#### Name
+#### Page Count
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/demo/demo1.jpg)
+Using Apache Tika, count the number of pages in a PDF. 
+
+#### Image Spec
+
+Using Apache Tika, check image technical metadata for conformance to specific size specifications.
+
+#### Create Bag and Validate Bag
+
+See [[Bagit]]
+
+#### Counter Compliance Check
+
+See [[Counter compliance reports]]
+
