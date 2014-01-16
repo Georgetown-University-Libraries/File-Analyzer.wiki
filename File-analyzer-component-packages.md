@@ -5,8 +5,13 @@ The Core package contains [[File Test Rule]]s and [[File Import Rule]]s
 * with general applicability to multiple institutions
 * that do not depend on libraries other than the core java libraries
 
-### Core Package Contents
 #### Count Files By Type
+This test counts the number of files found by file extension.
+A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
+
+#### 
+This rule will generate a listing of the full path to every file it finds.
+The purpose of this tool is to generate a file list for import into other applications.
 
 ## Demo Package - integrated with Apache Tika (for metadata extraction) and BagIt
 The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
