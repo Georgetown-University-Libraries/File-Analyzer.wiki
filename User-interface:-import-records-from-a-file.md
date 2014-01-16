@@ -12,7 +12,7 @@ If applicable to the selected task, the **Properties** tab will list runtime par
 
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uii3.jpg)
 
-After clicking import, your results will appear on a **Results Tab**.  As multiple tasks are run, each result tab will be given a new name.  ([[User Interface: View Results]])
+After clicking import, your results will appear on a **Results Tab**.  As multiple tasks are run, each result tab will be given a new name.  ([[User Interface: Viewing Results]])
 
 ![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uii4.jpg)
 
