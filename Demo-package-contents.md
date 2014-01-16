@@ -12,7 +12,7 @@ Using Apache Tika, check image technical metadata for conformance to specific si
 
 #### Create Bag and Validate Bag
 
-See [[Bagit]]
+See [[Bagit automation]]
 
 #### Counter Compliance Check
 
