@@ -1,5 +1,7 @@
 [[File analyzer component packages]]
 
+## File Test Rules
+
 #### Count Files By Type
 This test counts the number of files found by file extension.
 A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
@@ -79,5 +81,12 @@ This code is provided as an example of how to create a file name validation rout
         });
     }
 
+#### Digital Derivatives
+See [[Digitial Derivatives]]
 
+#### Counter Compliance (CSV)
+In the core package, the Counter Compliance tests apply only to text files.  Use the updated version in the Demo package to parse XLSX files as well.
 
+See [[Counter Compliance]]
+
+## File Import Rules
