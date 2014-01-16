@@ -1,3 +1,5 @@
+[[File analyzer component packages]]
+
 #### Count Files By Type
 This test counts the number of files found by file extension.
 A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
