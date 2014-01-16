@@ -5,10 +5,4 @@ This page describes the use of the File Analyzer.
 * [[User Interface: Watching a Task in Progress]]
 * [[User Interface: Viewing Task Details]]
 * [[User Interface: Viewing Results]]
-## Merge Results
-
-## Results Tab
-
-### Filtering
-
-### Export
+* [[User Interface: Merging and Comparing Results]]
