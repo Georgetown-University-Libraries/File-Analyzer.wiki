@@ -1,6 +1,6 @@
 This page describes the use of the File Analyzer.
 
-![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/uic1.jpg)
+![Screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/UI/ui1.jpg)
 
 * [[User Interface: Search the File System]]
 * [[User Interface: Import Records from a File]]
