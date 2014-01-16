@@ -8,7 +8,8 @@ The Core package contains [[File Test Rule]]s and [[File Import Rule]]s
 #### Count Files By Type
 This test counts the number of files found by file extension.
 A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Core/core1.jpg)
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/core/core1.jpg)
 
 #### List Files
 This rule will generate a listing of the full path to every file it finds.
