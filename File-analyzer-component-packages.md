@@ -21,10 +21,10 @@ Georgetown University has successfully automated a number of DSpace ingest tasks
 
 [[DSpace Package Contents]]
 
-DSpace Tools Overview
-* http://prezi.com/wridwe2h0d4a/automating-dspace-folder-creation/?kw=view-wridwe2h0d4a&rc=ref-16497460
-* http://prezi.com/cigoderbzi2g/dspace-ingest-via-file-analyzer/?kw=view-cigoderbzi2g&rc=ref-16497460
-* http://or2013.net/sessions/focus-your-content-not-ingesting-your-content
+### DSpace Tools Overview Presentations
+* [Why Bulk Ingest Automation is Needed (Prezi)](http://prezi.com/wridwe2h0d4a/automating-dspace-folder-creation/?kw=view-wridwe2h0d4a&rc=ref-16497460)
+* [Running the Bulk Ingest Process (Prezi)](http://prezi.com/cigoderbzi2g/dspace-ingest-via-file-analyzer/?kw=view-cigoderbzi2g&rc=ref-16497460)
+* [Open Repositories Presentation Describing this Process](http://or2013.net/sessions/focus-your-content-not-ingesting-your-content)
 
 ### Custom Packages
 An institution can create their own module containing highly customized rules.
