@@ -17,7 +17,7 @@ Given the set of Digital Objects, there is a need to look for complete sets of o
 * "Thumbs.db"
 
 ### The “Digital Derivatives” rule will help perform this function.
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i1.png) 
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i1.png) 
 
 ## Default Match Rule
 In order to make this rule flexible, the user must enter a regular expression match to help identify common sets of items.  The default pattern is shown here.
@@ -32,10 +32,10 @@ File Extensions Required: .tif,.jpg
 * look for tif files and jpg files
 Note that the following results are not very helpful because the derivatives are not grouped together.
 
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i2.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i2.png)
 
 ## Customized Match Rule
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i3.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i3.png)
 
 Match: ^(.*?)(_\d)?\.[^\.]+$
 * ^ - beginning of name
@@ -50,27 +50,27 @@ File Extensions Required: .tif,.jpg
 * look for tif files and jpg files
 
 The new results are an improvement
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i4.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i4.png)
 
 Note that the duplicate items were found for “.jpg”.
 
 ## One additional refinement
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i5.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i5.png)
 
 Note the results
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i6.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i6.png)
 
 ## Note the results if the required file extensions are modified
 Required extensions: _1.tif,_2.jpg
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i7.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i7.png)
 
 ##Add a required extension that does not exist
 
 Required extensions: _1.tif,_2.jpg,_4.bmp
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i8.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i8.png)
 
 ## Make the new extension optional
 
 Required extensions: _1.tif,_2.jpg,_3.jpg
 Optional extensions: _4.bmp
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Derivatives/i9.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Derivatives/i9.png)
