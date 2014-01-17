@@ -7,10 +7,10 @@ Note that the following rules are not distributed with the File Analyzer code ba
 
 ### Patron File Processing
 This rule applies library specific business rules to patron files when importing and exporting data from the ILS (integrated library system). 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Stories/Georgetown/GU1.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Stories/Georgetown/GU1.jpg)
 
 ### Reporting Library Fines Across the University
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Stories/Georgetown/GU2.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Stories/Georgetown/GU2.jpg)
 
 ### Converting ILS Invoice Data to the University Accounting System
 The university is migrating to a new accounting system.  The ILS invoicing system cannot support the level of detail required by the new accounting system.  The Georgetown University Library has written a custom File Analyzer rule to map legacy accounting codes into the fully qualified accounting records required by the new accounting system.
