@@ -23,7 +23,7 @@ See [[User Interface Overview]] for user instructions.
 
 ### What you might want to do with this file of records
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/Overview/Slide5.JPG)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Overview/Slide5.JPG)
 
 ### The File Analyzer can apply an [[File Import Rule]] against every record and generate a reprt
 
