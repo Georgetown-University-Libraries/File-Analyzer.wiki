@@ -4,7 +4,7 @@ The File Analyzer Tool walks a directory tree and performs a "File Test" on each
  
 ##Components of a File Import Rule
 ### Name and description: explains the File Import Rule to a user
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/IM1.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/IM1.jpg)
 
     public classclass CountKey extends DefaultImporter {
  
@@ -19,7 +19,7 @@ The File Analyzer Tool walks a directory tree and performs a "File Test" on each
     }
 
 ### Properties: runtime parameters that the user can pass to the File Import Rule
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/IM2.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/IM2.jpg)
 
     public static final String DELIM = "Delimiter";
     public static final String HEADROW = "HeadRow";
@@ -35,7 +35,7 @@ The File Analyzer Tool walks a directory tree and performs a "File Test" on each
     }
 
 ### Result Stats: defines the resulting information that will be displayed to the user (as a table)
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/FileTest/IM3.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/IM3.jpg)
 
     public static enum MULT {ONE, MANY;}
     private static enum CountStatsItems implements StatsItemEnum {
