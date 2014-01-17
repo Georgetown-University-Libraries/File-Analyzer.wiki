@@ -2,15 +2,15 @@ This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/ba
 
 ## Verify Bag
 Given an existing Bag, verify that the integrity of the Bag contents.
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/BagIt/i1.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/BagIt/i1.png)
 
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/BagIt/i2.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/BagIt/i2.png)
 
 
 ## Create a Bag from an existing directory
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/BagIt/i3.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/BagIt/i3.png)
 
-![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/master/doc/WikiScreenShots/BagIt/i4.png)
+![screen-shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/BagIt/i4.png)
 
 ## TODO's
 
