@@ -11,7 +11,7 @@
 1.  Run maven install locally to download the appropriate version of Apache Tika and BagIt
 1. Create a Java project
 1. Each FileAnalyzer package will be in its own source folder
-    
+``    
     <classpath>
         <classpathentry kind="src" path="demo/src/main"/>
         <classpathentry kind="src" path="dspace/src/main"/>
