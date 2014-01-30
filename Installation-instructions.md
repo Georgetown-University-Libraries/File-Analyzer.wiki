@@ -12,7 +12,8 @@
 1. Create a Java project
 1. Each FileAnalyzer package will be in its own source folder
     
-`    <classpath>
+`    
+    <classpath>
         <classpathentry kind="src" path="demo/src/main"/>
         <classpathentry kind="src" path="dspace/src/main"/>
         <classpathentry kind="src" path="core/src/main"/>
@@ -20,7 +21,8 @@
         <classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/gov/loc/bagit/4.8/bagit-4.8.jar"/>
         <classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/org/apache/tika/tika-app/1.4/tika-app-1.4.jar"/>
         <classpathentry kind="output" path="bin"/>`
-    </classpath>`
+    </classpath>
+`
     
 
 
