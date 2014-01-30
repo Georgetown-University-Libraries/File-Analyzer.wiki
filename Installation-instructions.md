@@ -21,7 +21,7 @@
         <classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/org/apache/tika/tika-app/1.4/tika-app-1.4.jar"/>
         <classpathentry kind="output" path="bin"/>
     </classpath>
-    
+``    
 ## Deployments
 This code will build 3 flavors of the File Analyzer.
 ### 1. Core File Analyzer 
