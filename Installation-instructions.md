@@ -13,10 +13,9 @@
 1. Each FileAnalyzer package will be in its own source folder
     
 `    
+
     <classpath>
-    
         <classpathentry kind="src" path="demo/src/main"/>
-    
         <classpathentry kind="src" path="dspace/src/main"/>
         <classpathentry kind="src" path="core/src/main"/>
         <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
