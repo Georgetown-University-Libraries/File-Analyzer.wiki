@@ -12,7 +12,6 @@
 1. Create a Java project
 1. Each FileAnalyzer package will be in its own source folder
     
-    `
 
         <classpath>
             <classpathentry kind="src" path="demo/src/main"/>
@@ -24,7 +23,6 @@
             <classpathentry kind="output" path="bin"/>`
         </classpath>
 
-    `   
 
 
 ## Deployments
