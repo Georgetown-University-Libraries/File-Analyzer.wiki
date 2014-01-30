@@ -8,21 +8,19 @@
 - Run mvn install from the root directory
 
 ## Eclipse Configuration
-# Run maven install locally to download the appropriate version of Apache Tika and BagIt
-# Create a Java project
-# Each FileAnalyzer package will be in its own source folder
-{code}
-<?xml version="1.0" encoding="UTF-8"?>
-<classpath>
-	<classpathentry kind="src" path="demo/src/main"/>
-	<classpathentry kind="src" path="dspace/src/main"/>
-	<classpathentry kind="src" path="core/src/main"/>
-	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
-	<classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/gov/loc/bagit/4.8/bagit-4.8.jar"/>
-	<classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/org/apache/tika/tika-app/1.4/tika-app-1.4.jar"/>
-	<classpathentry kind="output" path="bin"/>
-</classpath>
-{code}
+1.  Run maven install locally to download the appropriate version of Apache Tika and BagIt
+1. Create a Java project
+1. Each FileAnalyzer package will be in its own source folder
+    <?xml version="1.0" encoding="UTF-8"?>
+    <classpath>
+        <classpathentry kind="src" path="demo/src/main"/>
+        <classpathentry kind="src" path="dspace/src/main"/>
+        <classpathentry kind="src" path="core/src/main"/>
+        <classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+        <classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/gov/loc/bagit/4.8/bagit-4.8.jar"/>
+        <classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/org/apache/tika/tika-app/1.4/tika-app-1.4.jar"/>
+        <classpathentry kind="output" path="bin"/>
+    </classpath>
 
 ## Deployments
 This code will build 3 flavors of the File Analyzer.
