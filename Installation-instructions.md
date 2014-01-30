@@ -1,25 +1,42 @@
-PREREQUISITES
+## Pre-requisites
 - JDK 1.6 or higher (for build)
 - JRE 1.6 or higher (for runtime)
 - Maven (or you will need to compile the modules manually)
 
-INSTALLATION
+## Installation
 - Clone this code to your computer
-- Run mvn install
+- Run mvn install from the root directory
 
-DEPLOYMENTS
+## Eclipse Configuration
+# Run maven install locally to download the appropriate version of Apache Tika and BagIt
+# Create a Java project
+# Each FileAnalyzer package will be in its own source folder
+{code}
+<?xml version="1.0" encoding="UTF-8"?>
+<classpath>
+	<classpathentry kind="src" path="demo/src/main"/>
+	<classpathentry kind="src" path="dspace/src/main"/>
+	<classpathentry kind="src" path="core/src/main"/>
+	<classpathentry kind="con" path="org.eclipse.jdt.launching.JRE_CONTAINER"/>
+	<classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/gov/loc/bagit/4.8/bagit-4.8.jar"/>
+	<classpathentry kind="lib" path="C:/Users/yourid/.m2/repository/org/apache/tika/tika-app/1.4/tika-app-1.4.jar"/>
+	<classpathentry kind="output" path="bin"/>
+</classpath>
+{code}
+
+## Deployments
 This code will build 3 flavors of the File Analyzer.
-## 1. Core File Analyzer 
+### 1. Core File Analyzer 
 
 All code runs from a self-extracting jar file
 
-## 2. DSpace File Analyzer
+### 2. DSpace File Analyzer
 
 This version of the file analyzer is a self-extracting jar file that references the core file analyzer jar file. 
 
 It contains tools for automating the creation of DSpace ingestion folders
 
-## 3. Demo File Analyzer
+### 3. Demo File Analyzer
 
 This version contains extensions illustrating various capabilities of the File Analyzer.  
 
