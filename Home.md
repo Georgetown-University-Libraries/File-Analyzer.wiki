@@ -25,7 +25,7 @@ See [[User Interface Overview]] for user instructions.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Overview/Slide5.JPG)
 
-### The File Analyzer can apply an [[File Import Rule]] against every record and generate a reprt
+### The File Analyzer can apply an [[File Import Rule]] against every record and generate a report
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Overview/Slide6.JPG)
 
