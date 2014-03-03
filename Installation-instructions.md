@@ -4,7 +4,7 @@
 - Maven (or you will need to compile the modules manually)
 
 ## Installation
-- Clone this code to your computer
+- Clone this GitHub repository to your computer
 - Run mvn install from the root directory
 
 ## Eclipse Configuration
