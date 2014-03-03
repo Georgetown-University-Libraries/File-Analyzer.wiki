@@ -19,13 +19,13 @@
 
 User documentation is available at the link listed above.
 
-* [Searching the File System|https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/User-Interface%3A-Search-the-File-System]
-* [Viewing Results|https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/User-interface%3A-viewing-results]
+* [[User Interface: Search the File System]]
+* [[User interface: viewing results]]
 ** Sorting results
 ** Filtering results
 ** Exporting results
-* [Running a file import|https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/User-interface%3A-import-records-from-a-file]
-* [Merging results|https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/User-interface%3A-Merging-and-Comparing-Results]
+* [[User interface: import records from a file]]
+* [[User interface: Merging and Comparing Results]
 
 ## Try it yourself
 
