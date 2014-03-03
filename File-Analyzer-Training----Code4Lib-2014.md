@@ -34,14 +34,18 @@ Sample data files corresponding to these exercises will be provided at the start
 ### Exercises to try
 
 **Run "Count Files by Type" on the "01_Flash Drive Inventory" folder.**
+
 * Sort the results from highest count to lowest count.  What file type occurs most frequently?
+
 **Run "Match by Name" on the "01_Flash Drive Inventory"&nbsp;folder.&nbsp;**
 * Which file names have been duplicated?
 * Remove your open tabs
+
 **Run "Match by Base Name"**
 * on the PDF folder
 * run it again on the Word Docs folder
 * Which word document does not have a corresponding PDF?
+
 **Remove the tabs from all of your prior tests.**
 
 **Run "Sort by Checksum" looking only at image files**
