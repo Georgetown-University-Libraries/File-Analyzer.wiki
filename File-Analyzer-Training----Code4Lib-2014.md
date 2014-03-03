@@ -1,6 +1,6 @@
-# Pre-requisites
+# Pre-conference Preparation Tasks
 * Install and build the File Analyzer (required): [[Installation instructions]]
-* Send Terry a quick note confirming that you were able to complete the installs.  At the end of the pre-conference session, we will code a custom File Analyzer rule.  In your email, indicate your level of experience programming in Java.  
+* Send Terry a quick note confirming that you were able to complete the installs.  At the end of the pre-conference session, we will code a custom File Analyzer rule.  In your email, indicate your level of experience/comfort programming in Java.  This portion of the session will be tailored to the experience of the audience.
 * A Java IDE is recommended for last portion of the pre-conference.  If you do not already have a Java IDE available, consider installing the Eclipse Standard Edition: https://www.eclipse.org/downloads/
 
 # Training Outline
