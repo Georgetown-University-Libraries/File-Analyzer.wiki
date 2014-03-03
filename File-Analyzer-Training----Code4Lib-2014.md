@@ -1,14 +1,15 @@
 # Pre-requisites
-* Install and build the File Analyzer (required): [https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/Installation-instructions](Installation Instructions)
-* Send Terry a quick note confirming that you were able to complete the installs.  Indicate your level of experience programming in Java.
-* Recommended: Install a JAVA IDE (Eclipse is recommended if you have no preference)
+* Install and build the File Analyzer (required): [[Installation instructions]]
+* Send Terry a quick note confirming that you were able to complete the installs.  At the end of the pre-conference session, we will code a custom File Analyzer rule.  In your email, indicate your level of experience programming in Java.  
+* A Java IDE is recommended for last portion of the pre-conference.  If you do not already have a Java IDE available, consider installing the Eclipse Standard Edition: https://www.eclipse.org/downloads/
 
 # Training Outline
 
 * File Analyzer Overview
 * Try it yourself
-* Demonstration of Georgetown Customizations
+* Demonstration of highly customized File Analyzer Rules
 * Your ideas for future customizations
+* Coding a File Analyzer rule
 
 ## Overview Documentation
 
@@ -28,11 +29,7 @@ User documentation is available at the link listed above.
 
 ## Try it yourself
 
-### Getting Started
-
-Double click this file to start the program.
-
-*Data Files for this class: ??*
+Sample data files corresponding to these exercises will be provided at the start of the pre-conference session.
 
 ### Exercises to try
 
@@ -56,7 +53,7 @@ Double click this file to start the program.
 ** Use the merge tool to compare your imported file to the results from your checksum test
 ** No differences should exist
 
-## Demonstration of Georgetown Customizations
+## Demonstration of Customized File Analyzer Rules
 
 * Counter compliant report validation
 * Output to Bursar processing
@@ -64,6 +61,7 @@ Double click this file to start the program.
 * Identify digital derivatives
 * ETD Processing
 
-## Your ideas for future customizations
+## Discussion: Your ideas for future customizations
 
 ## Coding a customization
+* [[Coding new File Test Rules and new File Import Rules]]
