@@ -13,7 +13,7 @@
 
 ## Overview Documentation
 
-* [http://georgetown-university-libraries.github.io/File-Analyzer/]
+* [File Analyzer Documentation](http://georgetown-university-libraries.github.io/File-Analyzer/)
 
 ## Demonstration of basic tasks
 
