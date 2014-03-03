@@ -1,5 +1,5 @@
 # Pre-requisites
-* Install and build the File Analyzer (required)
+* Install and build the File Analyzer (required): [https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/Installation-instructions](Installation Instructions)
 * Send Terry a quick note confirming that you were able to complete the installs.  Indicate your level of experience programming in Java.
 * Recommended: Install a JAVA IDE (Eclipse is recommended if you have no preference)
 
