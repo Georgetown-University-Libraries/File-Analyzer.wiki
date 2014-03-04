@@ -4,12 +4,12 @@
 * Maven (or you will need to compile the modules manually)
 
 ## Installation
-* Clone this GitHub repository to your computer
-* Open a command window/shell window and cd to the directory where the project is installed
+1. Clone this GitHub repository to your computer
+1. Open a command window/shell window and cd to the directory where the project is installed
     
     ``C:\Users\yourid\Documents\GitHub\File-Analyzer>``
     
-* Run **mvn install** from the root directory
+1. Run **mvn install** from the root directory
 
     `C:\Users\yourid\Documents\GitHub\File-Analyzer>mvn install`
     
@@ -27,11 +27,11 @@ Maven will compile your code and it will download open source dependencies for t
     
 Maven builds have a default convention when building resources.  Code that is built for a project will end up in the **target** directory for theproject.
 
-Check the contents of the **core/target** directory.
+1. Check the contents of the **core/target** directory.
 * This directory will contain a the file **CoreFileAnalyzer-2.0.jar**.
 * This file is a self-extracting jar file.  Launch this file to run the most basic form of the File Analyzer.
 
-Check the contents of the **demo/target** directory
+1. Check the contents of the **demo/target** directory
 * There are several jar files in this directory because this project includes Apache Tika and BagIt.
 * This directory will contain the file **DemoFileAnalyzer-2.0.jar**
 * This file is a self-extracting jar file containing with dependencies on all of the other jar files in the directory.
