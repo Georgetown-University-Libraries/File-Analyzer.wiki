@@ -11,6 +11,7 @@
     
 * Run **mvn install** from the root directory
 
+    
     C:\Users\twb27\Documents\GitHub\File-Analyzer>mvn install
     [INFO] Scanning for projects...    
     [WARNING]    
@@ -38,6 +39,7 @@
     [INFO] ------------------------------------------------------------------------
     
     ...
+    
 
 ## Eclipse Configuration
 1. Run maven install locally to download the appropriate version of Apache Tika and BagIt
