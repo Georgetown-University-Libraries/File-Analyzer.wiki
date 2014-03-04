@@ -6,13 +6,13 @@
 ## Installation
 * Clone this GitHub repository to your computer
 * Open a command window/shell window and cd to the directory where the project is installed
-
+    
     C:\Users\yourid\Documents\GitHub\File-Analyzer>
-
+    
 * Run mvn install from the root directory
 
 ## Eclipse Configuration
-1.  Run maven install locally to download the appropriate version of Apache Tika and BagIt
+1. Run maven install locally to download the appropriate version of Apache Tika and BagIt
 1. Create a Java project
 1. Each FileAnalyzer package will be in its own source folder
     
