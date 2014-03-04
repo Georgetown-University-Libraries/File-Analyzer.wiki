@@ -13,6 +13,18 @@
 
     `C:\Users\yourid\Documents\GitHub\File-Analyzer>mvn install`
     
+Maven will compile your code and it will download open source dependencies for the project. Maven will generate a good deal of output.  When maven is complete, you should see something like the following.
+
+    ----------------------------------------------------------------------- 
+    Reactor Summary:
+    
+    FileAnalyzer ...................................... SUCCESS [0.486s]
+    CoreFileAnalyzer .................................. SUCCESS [1.680s]
+    DSpaceFileAnalyzer ................................ SUCCESS [1.005s]
+    DemoFileAnalyzer .................................. SUCCESS [5.849s]
+    -----------------------------------------------------------------------
+    BUILD SUCCESS
+    
 
 ## Eclipse Configuration
 1. Run maven install locally to download the appropriate version of Apache Tika and BagIt
