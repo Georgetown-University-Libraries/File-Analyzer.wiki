@@ -1,11 +1,13 @@
 ## Pre-requisites
-- JDK 1.6 or higher (for build)
-- JRE 1.6 or higher (for runtime)
-- Maven (or you will need to compile the modules manually)
+* JDK 1.6 or higher (for build)
+* JRE 1.6 or higher (for runtime)
+* Maven (or you will need to compile the modules manually)
 
 ## Installation
-- Clone this GitHub repository to your computer
-- Run mvn install from the root directory
+* Clone this GitHub repository to your computer
+* Open a command window/shell window and cd to the directory where the project is installed
+> C:\Users\twb27\Documents\GitHub\File-Analyzer>
+* Run mvn install from the root directory
 
 ## Eclipse Configuration
 1.  Run maven install locally to download the appropriate version of Apache Tika and BagIt
