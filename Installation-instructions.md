@@ -11,34 +11,7 @@
     
 * Run **mvn install** from the root directory
 
-    
-    C:\Users\twb27\Documents\GitHub\File-Analyzer>mvn install
-    [INFO] Scanning for projects...    
-    [WARNING]    
-    [WARNING] Some problems were encountered while building the effective model for
-    edu.georgetown.library:DemoFileAnalyzer:jar:2.0
-    [WARNING] 'build.plugins.plugin.version' for org.apache.maven.plugins:maven-jar
-    plugin is missing. @ line 62, column 12
-    [WARNING]
-    [WARNING] It is highly recommended to fix these problems because they threaten
-    he stability of your build.
-    [WARNING]
-    [WARNING] For this reason, future Maven versions might no longer support buildi
-    g such malformed projects.
-    [WARNING]
-    [INFO] ------------------------------------------------------------------------
-    [INFO] Reactor Build Order:
-    [INFO]
-    [INFO] FileAnalyzer
-    [INFO] CoreFileAnalyzer   
-    [INFO] DSpaceFileAnalyzer
-    [INFO] DemoFileAnalyzer
-    [INFO]
-    [INFO] ------------------------------------------------------------------------
-    [INFO] Building FileAnalyzer 2.0
-    [INFO] ------------------------------------------------------------------------
-    
-    ...
+    `C:\Users\yourid\Documents\GitHub\File-Analyzer>mvn install`
     
 
 ## Eclipse Configuration
