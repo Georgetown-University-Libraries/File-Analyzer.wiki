@@ -7,7 +7,7 @@
 * Clone this GitHub repository to your computer
 * Open a command window/shell window and cd to the directory where the project is installed
     
-    C:\Users\yourid\Documents\GitHub\File-Analyzer>
+    ``C:\Users\yourid\Documents\GitHub\File-Analyzer>``
     
 * Run mvn install from the root directory
 
