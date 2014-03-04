@@ -27,11 +27,11 @@ Maven will compile your code and it will download open source dependencies for t
     
 Maven builds have a default convention when building resources.  Code that is built for a project will end up in the **target** directory for theproject.
 
-1. Check the contents of the **core/target** directory.
+Check the contents of the **core/target** directory.
 * This directory will contain a the file **CoreFileAnalyzer-2.0.jar**.
 * This file is a self-extracting jar file.  Launch this file to run the most basic form of the File Analyzer.
 
-1. Check the contents of the **demo/target** directory
+Check the contents of the **demo/target** directory
 * There are several jar files in this directory because this project includes Apache Tika and BagIt.
 * This directory will contain the file **DemoFileAnalyzer-2.0.jar**
 * This file is a self-extracting jar file containing with dependencies on all of the other jar files in the directory.
