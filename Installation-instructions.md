@@ -58,19 +58,19 @@ Check the contents of the **demo/target** directory
 
 
 
-## Deployments
+### Deployments
 This code will build 3 flavors of the File Analyzer.
-### 1. Core File Analyzer 
+#### 1. Core File Analyzer 
 
 All code runs from a self-extracting jar file
 
-### 2. DSpace File Analyzer
+#### 2. DSpace File Analyzer
 
 This version of the file analyzer is a self-extracting jar file that references the core file analyzer jar file. 
 
 It contains tools for automating the creation of DSpace ingestion folders
 
-### 3. Demo File Analyzer
+#### 3. Demo File Analyzer
 
 This version contains extensions illustrating various capabilities of the File Analyzer.  
 
