@@ -1,11 +1,11 @@
-## Pre-requisites
+### Pre-requisites
 * [Java SE JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.6 or higher (for build).  If you do not already had the JDK installed, install the most recent version.
 * [Apache Maven](http://maven.apache.org/) (or you will need to compile the modules manually)
 
-## Runtime pre-requisites (when deploying the File Analyzer for use by others)
+### Runtime pre-requisites (when deploying the File Analyzer for use by others)
 * [Java SE JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.6 or higher (for runtime, the JRE is included with the JDK).  If your users do not already had the JRE installed, install the most recent version.
 
-## Installation
+### Installation
 1. Clone this GitHub repository to your computer
 1. Open a command window/shell window and cd to the directory where the project is installed
     
@@ -40,7 +40,7 @@ Check the contents of the **demo/target** directory
 * Launch this file to run a more customized version of the File Analyzer.
 * Note: when moving this file to another location, be certain to move the other jar files along with it.
 
-## Eclipse Configuration
+### Eclipse Configuration
 1. Run maven install locally to download the appropriate version of Apache Tika and BagIt
 1. Create a Java project
 1. Each FileAnalyzer package will be in its own source folder
