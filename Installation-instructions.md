@@ -1,7 +1,7 @@
 ## Pre-requisites
-* JDK 1.6 or higher (for build)
-* JRE 1.6 or higher (for runtime)
-* Maven (or you will need to compile the modules manually)
+* [Java SE JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.6 or higher (for build).  If you do not already had it installed, install the most recent version.
+* Java SE JRE 1.6 or higher (for runtime, the JRE is included with the JDK)
+* [Apache Maven](http://maven.apache.org/) (or you will need to compile the modules manually)
 
 ## Installation
 1. Clone this GitHub repository to your computer
