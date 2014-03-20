@@ -73,13 +73,15 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 * http://catalog.data.gov/dataset/public-library-survey-pls-2011 (US Public libraries, 2011)
 * Key column 1,2,8
 
-## Demonstration of Customized File Analyzer Rules (institution specific)
+## Demonstration of Customized File Analyzer Rules 
 
 * Counter compliant report validation
-* Output to Bursar processing
-* Invoice processing
+* Output to Bursar processing*
+* Invoice processing*
 * Identify digital derivatives
-* ETD Processing
+* ETD Processing for DSpace ingest
+
+_*institution specific solution_
 
 ## Discussion: Your ideas for future customizations
 
