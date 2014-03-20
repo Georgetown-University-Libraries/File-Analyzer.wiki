@@ -59,7 +59,16 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 * Use the merge tool to compare your imported file to the results from your checksum test
 * No differences should exist
 
-## Demonstration of Customized File Analyzer Rules
+## Customized imports 
+
+### Regular Expression Parser
+
+* Sample text: https://www.nga.gov/collection/anA5.htm
+* Regex: ^([^,]+), ([^\t]+)\t([^,]+).*(\d\d\d\d).*(\d\d\d\d).*$
+* Sample text: http://en.wikipedia.org/wiki/Internet_media_type - save source as text
+* Regex: ^.*<code>(.*)</code>:.*$
+
+## Demonstration of Customized File Analyzer Rules (institution specific)
 
 * Counter compliant report validation
 * Output to Bursar processing
