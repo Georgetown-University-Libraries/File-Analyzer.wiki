@@ -68,6 +68,11 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 * Sample text: http://en.wikipedia.org/wiki/Internet_media_type - save source as text
 * Regex: ^.*<code>(.*)</code>:.*$
 
+### Count Key
+
+* http://catalog.data.gov/dataset/public-library-survey-pls-2011 (US Public libraries, 2011)
+* Key column 1,2,8
+
 ## Demonstration of Customized File Analyzer Rules (institution specific)
 
 * Counter compliant report validation
