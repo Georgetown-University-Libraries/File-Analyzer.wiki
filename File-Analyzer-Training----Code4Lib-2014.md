@@ -83,7 +83,14 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 
 _*institution specific solution_
 
-## Discussion: Your ideas for future customizations
+## Discussion: Your ideas for future enhancements
 
-## Coding a customization
+## Creating a File Test Rule or a File Import Rule
 * [[Coding new File Test Rules and new File Import Rules]]
+
+## Coding a File Test Rule or File Import Rule
+_The project to be implemented will be determined by the interest of the group._
+
+* Parse MARC records and validate custom business logic: [Marc-File-Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer)
+* Analyze Digital Image Properties: [Enhance the Image Properties Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/ImageProperties.java)
+* PDF Introspection: [Enhance the Page Count Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/PageCount.java)
