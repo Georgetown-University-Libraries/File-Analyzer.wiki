@@ -93,9 +93,17 @@ _*institution specific solution_
 ## Coding a File Test Rule or File Import Rule
 _The project to be implemented will be determined by the interest of the group._
 
-* Parse MARC records and validate custom business logic: [Marc-File-Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer)
+**Parse MARC records and validate custom business logic**
+
+* [Marc-File-Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer)
 * Sample Marc files: https://archive.org/details/unc_catalog_marc
-* Analyze Digital Image Properties: [Enhance the Image Properties Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/ImageProperties.java)
+
+**Analyze Digital Image Properties**
+
+* [Enhance the Image Properties Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/ImageProperties.java)
 * Some sample images: http://commons.wikimedia.org/wiki/Libraries (click through and download a handful)
-* PDF Introspection: [Enhance the Page Count Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/PageCount.java)
+
+**PDF Introspection**
+
+* [Enhance the Page Count Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/PageCount.java)
 * Some sample PDF's: http://code4lib.org/conference/2009/schedule (download a handful from the bottom of the page)
