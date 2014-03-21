@@ -30,7 +30,7 @@ User documentation is available at the link listed above.
 ## Try it yourself
 
 Sample data files corresponding to these exercises will be provided at the start of the pre-conference session.
-Download the [exercise test files](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data/archive/master.zip) from GitHub.  Extract the contents of the zip file after you download it.
+Download the [exercise test files](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data/archive/master.zip) from [GitHub](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data).  Extract the contents of the zip file after you download it.
 
 ### Exercises to try
 
@@ -43,7 +43,7 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 * Remove your open tabs
 
 **Run "Match by Base Name"**
-* on the PDF folder
+* on the PDFs folder
 * run it again on the Word Docs folder
 * Which word document does not have a corresponding PDF?
 
