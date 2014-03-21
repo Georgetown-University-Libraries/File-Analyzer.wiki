@@ -75,6 +75,8 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 
 ## Demonstration of Customized File Analyzer Rules 
 
+* Image Properties
+* Page Count
 * Counter compliant report validation
 * Output to Bursar processing*
 * Invoice processing*
