@@ -64,9 +64,9 @@ Download the [exercise test files](https://github.com/Georgetown-University-Libr
 ### Regular Expression Parser
 
 * Sample text: https://www.nga.gov/collection/anA5.htm
-* Regex: ^([^,]+), ([^\t]+)\t([^,]+).*(\d\d\d\d).*(\d\d\d\d).*$
+* Regex: `^([^,]+), ([^\t]+)\t([^,]+).*(\d\d\d\d).*(\d\d\d\d).*$`
 * Sample text: http://en.wikipedia.org/wiki/Internet_media_type - save source as text
-* Regex: ^.*<code>(.*)</code>:.*$
+* Regex: `^.*<code>(.*)</code>:.*$`
 
 ### Count Key
 
