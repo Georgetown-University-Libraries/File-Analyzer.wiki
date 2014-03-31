@@ -1,9 +1,9 @@
 ### Pre-requisites
-* [Java SE JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.6 or higher (for build).  If you do not already had the JDK installed, install the most recent version.
+* [Java SE JDK](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.7 or higher (for build).  If you do not already had the JDK installed, install the most recent version.
 * [Apache Maven](http://maven.apache.org/) (or you will need to compile the modules manually)
 
 ### Runtime pre-requisites (when deploying the File Analyzer for use by others)
-* [Java SE JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.6 or higher (for runtime, the JRE is included with the JDK).  If your users do not already had the JRE installed, install the most recent version.
+* [Java SE JRE](http://www.oracle.com/technetwork/java/javase/downloads/index.html) 1.7 or higher (for runtime, the JRE is included with the JDK).  If your users do not already had the JRE installed, install the most recent version.
 
 ### Installation
 1. Clone this GitHub repository to your computer
