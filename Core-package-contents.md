@@ -104,6 +104,28 @@ This rule requires an understanding of regular expressions.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/corei2.jpg)
 
+#### Multi Parser
+
+This rule will parse each line of a file against a sequence of regular expressions.  Resulting values are stored in named matching groups.  The sequence of patterns to apply to the file are stored in a rule file.
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi1.jpg)
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi2.jpg)
+
+    [COLS]
+    FIRST,LAST,ID,COST
+    
+    [PATTERNS]
+    # Sample Comment 1
+    ^(?<FIRST>[^\t\-]+)-(?<ID>[^\t]+)\t(?<LAST>[^\t]+).*\$(?<COST>\d+).*$
+    ^(?<FIRST>[^\t\-]+)-(?<ID>[^\t]+)\t(?<LAST>[^\t]+).*$
+    # Sample Comment 2
+    ^(?<FIRST>[^\t\-]+)\t(?<LAST>[^\t]+).*\$(?<COST>\d+).*$
+    ^(?<FIRST>[^\t\-]+)\t(?<LAST>[^\t]+).*$
+    ^$
+
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi3.jpg)
+
 #### Count Key
 Count the number of times a key value appears in a file.
 
