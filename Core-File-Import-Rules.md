@@ -38,9 +38,23 @@ Here is a sample Parser Rule File
     # Ignore empty lines
     ^$
 
+If you run this rule against the following test data
+
+    Joe	Smith	test $100 test
+    Jane	Doe	$400 aa 22
+    Bob-F123	Foo 
+    Dan-X222	Foober	$671
+    this is a line with no tabs at all
+    Jim Davis	aaa	$12345678 
+    
+    
+
+
 The resulting data will be displayed based on the named groups that were defined.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi3.jpg)
+
+Note: the sample files used in this example are available [here](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data/tree/master/MultiParser).
 
 ### Count Key
 Count the number of times a key value appears in a file.
