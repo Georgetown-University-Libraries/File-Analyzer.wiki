@@ -1,51 +1,51 @@
 [[Core package contents]]
 
-#### Count Files By Type
+### Count Files By Type
 This test counts the number of files found by file extension.
 A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core1.jpg)
 
-#### List Files
+### List Files
 This rule will generate a listing of the full path to every file it finds.
 The purpose of this tool is to generate a file list for import into other applications.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core2.jpg)
 
-#### List Directories
+### List Directories
 This rule will generate a listing of the unique directory names found within a specific directory.
 The purpose of this rule is to generate an tracking list when performing a similar **batch process** on a collection of directories.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core3.jpg)
 
-#### Match By Name
+### Match By Name
 This test reports on file size by name regardless of the directory in which a file name is found.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core4.jpg)
 
-#### Match by Base Name
+### Match by Base Name
 This test reports on file size by base name (no extension) regardless of the directory in which a file name is found.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core5.jpg)
 
-#### Sort By Checksum
+### Sort By Checksum
 This test reports the checksum for a given filename.
 The summary report will identify files with the same checksum value.
 You may select from a number of standard checksum algorithms.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core6.jpg)
 
-#### Match by Path
+### Match by Path
 This test counts the number of items found in a specific directory.  This test will also compute cumulative totals found for each directory that is scanned.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core7.jpg)
 
-#### Count by Type and Directory
+### Count by Type and Directory
 This test counts the number of items found in a specific directory.  This test will also compute cumulative totals found for each directory that is scanned.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/core8.jpg)
 
-#### Random Sampling Mil 105E
+### Random Sampling Mil 105E
 This test will return a list of files in random order for QC processing.
 Select the AQL (acceptable quality level) target for your test.  
 This rule will generate a random sample of the appropriate size based on the number of files found.
@@ -55,7 +55,7 @@ See http://en.wikipedia.org/wiki/MIL-STD-105 for an explaination.
 
 Using the Filter and Export capabilities of the File Analyzer, a random sampling can be exported for use in a quality control process.
 
-#### Lowercase Test
+### Lowercase Test
 This test will check that all files are named with only lowercase characters.
 The File Analzyer can be re-compiled to allow the actual re-name to take place.
 
@@ -79,10 +79,10 @@ This code is provided as an example of how to create a file name validation rout
         });
     }
 
-#### Digital Derivatives
+### Digital Derivatives
 See [[Identify digital derivatives]]
 
-#### Counter Compliance (CSV)
+### Counter Compliance (CSV)
 In the core package, the Counter Compliance tests apply only to text files.  Use the updated version in the Demo package to parse XLSX files as well.
 
 See [[Counter compliant reports]]
