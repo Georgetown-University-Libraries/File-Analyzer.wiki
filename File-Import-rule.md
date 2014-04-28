@@ -1,7 +1,5 @@
 File Import Rules act on a single file at one time.  A File Import Rule generally reports on the status of each record that is found within a given file.
 
-The File Analyzer Tool walks a directory tree and performs a "File Test" on each file that is encountered.  The application framework allows new File Tests to be quickly developed and deployed into the application.  The results of each File Test are compiled into a table that summarizes the results of the analysis.
- 
 ##Components of a File Import Rule
 ### Name and description: explains the File Import Rule to a user
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/IM1.jpg)
