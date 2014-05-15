@@ -26,6 +26,11 @@ See [[DSpace Institutional Repository Ingest]] for an illustration of these tool
 * [Running the Bulk Ingest Process (Prezi)](http://prezi.com/cigoderbzi2g/dspace-ingest-via-file-analyzer/?kw=view-cigoderbzi2g&rc=ref-16497460)
 * [Open Repositories Presentation Describing this Process](http://or2013.net/sessions/focus-your-content-not-ingesting-your-content)
 
+### Marc File Analyzer
+Georgetown University has created a version of the File Analyzer that reads and analyzes Marc records: [Marc File Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer).  This build of this component is not fully automated with Maven.  The build requires a manual download of the Marc4j library.
+
+[[Marc File Analyzer Package Contents]]
+
 ### Custom Packages
 An institution can create their own module containing highly customized rules.
 
