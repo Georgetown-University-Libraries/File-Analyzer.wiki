@@ -10,7 +10,11 @@ The purpose of this rule is to validate the contents of Marc files created by a 
 
 #### Set runtime options (set local cataloging agencies)
 
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc2.jpg)
+
 #### Review the report
+
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc3.jpg)
 
 ### Marc Encoding Check (code still in beta)
 
@@ -18,4 +22,8 @@ The purpose of this rule is to identify the encoding of Marc records prior to up
 
 #### Select the Marc Encoding Check Import Rule
 
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc4.jpg)
+
 #### Review the generated report
+
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc5.jpg)
