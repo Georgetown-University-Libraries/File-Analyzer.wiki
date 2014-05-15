@@ -6,7 +6,7 @@ The purpose of this rule is to validate the contents of Marc files created by a 
 
 #### Select the Outsourced MARC Validation Import Rule
 
-![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/marc/marc1.jpg)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc1.jpg)
 
 #### Set runtime options (set local cataloging agencies)
 
