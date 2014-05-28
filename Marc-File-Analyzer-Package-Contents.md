@@ -6,15 +6,15 @@ The purpose of this rule is to validate the contents of Marc files created by a 
 
 #### Select the Outsourced MARC Validation Import Rule
 
-![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc1.jpg)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/outsourced-01.png)
 
 #### Set runtime options (set local cataloging agencies)
 
-![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc2.jpg)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/outsourced-02.png)
 
 #### Review the report
 
-![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc3.jpg)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/outsourced-03.png)
 
 ### Marc Encoding Check (code still in beta)
 
