@@ -2,7 +2,7 @@ This page describes the use of the File Analyzer.
 
 ![Screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/UI/ui1.jpg)
 
-* [[User Interface: Search the File System]]
+* [[User Interface - Search the File System]]
 * [[User Interface: Import Records from a File]]
 * [[User Interface: Watching a Task in Progress]]
 * [[User Interface: Viewing Results]]
