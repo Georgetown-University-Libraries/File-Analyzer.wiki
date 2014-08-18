@@ -2,38 +2,36 @@ The File Analyzer is a general purpose desktop (and command line) tool designed 
 
 The tasks that have been written into the File Analyzer code base have been optimized for use by libraries, archives, and other cultural heritage institutions.
 
-test
-
 See [[User Interface Overview]] for user instructions.
 
 ## Purpose of the File Analyzer
 ### Imagine that you have a collection of files spread across multiple directories
 
-![screen shot](Slide1.jpg)
+![screen shot](slide1.jpg)
 
 ### What you might want to do with each file
 
-![screen shot](Slide2.jpg)
+![screen shot](slide2.jpg)
 
 ### The File Analyzer can scan your files and perform a [[File Test Rule]] on each file
 
-![screen shot](Slide3.jpg)
+![screen shot](slide3.jpg)
 
 ### Imagine instead that you have a single file containing multiple records
 
-![screen shot](Slide4.jpg)
+![screen shot](slide4.jpg)
 
 ### What you might want to do with this file of records
 
-![screen shot](Slide5.jpg)
+![screen shot](slide5.jpg)
 
 ### The File Analyzer can apply an [[File Import Rule]] against every record and generate a report
 
-![screen shot](Slide6.jpg)
+![screen shot](slide6.jpg)
 
 ### The results of multiple File Analyzer operations can be merged for comparison purposes
 
-![screen shot](Slide7.jpg)
+![screen shot](slide7.jpg)
 
 ## What is the File Analyzer?
 
