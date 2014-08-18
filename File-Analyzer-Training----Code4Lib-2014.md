@@ -19,13 +19,13 @@
 
 User documentation is available at the link listed above.
 
-* [[User Interface: Search the File System]]
-* [[User interface: viewing results]]
+* [[User Interface - Search the File System]]
+* [[User interface - viewing results]]
 * Sorting results
 * Filtering results
 * Exporting results
-* [[User interface: import records from a file]]
-* [[User interface: Merging and Comparing Results]]
+* [[User interface - import records from a file]]
+* [[User interface - Merging and Comparing Results]]
 
 ## Try it yourself
 
