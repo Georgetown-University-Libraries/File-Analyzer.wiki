@@ -2,6 +2,8 @@ The File Analyzer is a general purpose desktop (and command line) tool designed 
 
 The tasks that have been written into the File Analyzer code base have been optimized for use by libraries, archives, and other cultural heritage institutions.
 
+test
+
 See [[User Interface Overview]] for user instructions.
 
 ## Purpose of the File Analyzer
