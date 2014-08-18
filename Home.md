@@ -9,6 +9,9 @@ See [[User Interface Overview]] for user instructions.
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Overview/Slide1.JPG)
 
+![screen shot](Overview//Slide1.JPG)
+
+
 ### What you might want to do with each file
 
 ![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Overview/Slide2.JPG)
