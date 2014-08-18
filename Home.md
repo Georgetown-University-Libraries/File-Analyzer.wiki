@@ -7,7 +7,7 @@ See [[User Interface Overview]] for user instructions.
 ## Purpose of the File Analyzer
 ### Imagine that you have a collection of files spread across multiple directories
 
-![screen shot](Overview/Slide1.JPG)
+![screen shot](https://github.com/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide1.JPG)
 
 ### What you might want to do with each file
 
