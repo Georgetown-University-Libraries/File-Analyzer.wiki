@@ -7,7 +7,7 @@ See [[User Interface Overview]] for user instructions.
 ## Purpose of the File Analyzer
 ### Imagine that you have a collection of files spread across multiple directories
 
-![](overview-slide1.jpg)
+![](core1.jpg)
 
 ### What you might want to do with each file
 
