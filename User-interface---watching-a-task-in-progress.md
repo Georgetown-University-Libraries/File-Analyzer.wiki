@@ -2,9 +2,9 @@ Return to [[User Interface Overview]]
 
 ## Progress Panel: Monitor the progress of a task
 
-![Screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/UI/uip.jpg)
+![Screen shot](uip.jpg)
 
 ## Details Panel: Note the files that have been processed
 
-![Screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/UI/uipd.jpg)
+![Screen shot](uipd.jpg)
 

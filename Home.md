@@ -7,34 +7,34 @@ See [[User Interface Overview]] for user instructions.
 ## Purpose of the File Analyzer
 ### Imagine that you have a collection of files spread across multiple directories
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide1.JPG)
+![screen shot](Slide1.JPG)
 
 ![screen shot](Overview:Slide1.JPG)
 
 
 ### What you might want to do with each file
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide2.JPG)
+![screen shot](Slide2.JPG)
 
 ### The File Analyzer can scan your files and perform a [[File Test Rule]] on each file
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide3.JPG)
+![screen shot](Slide3.JPG)
 
 ### Imagine instead that you have a single file containing multiple records
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide4.JPG)
+![screen shot](Slide4.JPG)
 
 ### What you might want to do with this file of records
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide5.JPG)
+![screen shot](Slide5.JPG)
 
 ### The File Analyzer can apply an [[File Import Rule]] against every record and generate a report
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide6.JPG)
+![screen shot](Slide6.JPG)
 
 ### The results of multiple File Analyzer operations can be merged for comparison purposes
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Overview/Slide7.JPG)
+![screen shot](Slide7.JPG)
 
 ## What is the File Analyzer?
 

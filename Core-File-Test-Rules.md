@@ -4,46 +4,46 @@
 This test counts the number of files found by file extension.
 A report will be generated listing the number of files found for each extension as well as a cumulative number of bytes for files of each type.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core1.jpg)
+![screen shot](core1.jpg)
 
 ### List Files
 This rule will generate a listing of the full path to every file it finds.
 The purpose of this tool is to generate a file list for import into other applications.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core2.jpg)
+![screen shot](core2.jpg)
 
 ### List Directories
 This rule will generate a listing of the unique directory names found within a specific directory.
 The purpose of this rule is to generate an tracking list when performing a similar **batch process** on a collection of directories.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core3.jpg)
+![screen shot](core3.jpg)
 
 ### Match By Name
 This test reports on file size by name regardless of the directory in which a file name is found.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core4.jpg)
+![screen shot](core4.jpg)
 
 ### Match by Base Name
 This test reports on file size by base name (no extension) regardless of the directory in which a file name is found.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core5.jpg)
+![screen shot](core5.jpg)
 
 ### Sort By Checksum
 This test reports the checksum for a given filename.
 The summary report will identify files with the same checksum value.
 You may select from a number of standard checksum algorithms.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core6.jpg)
+![screen shot](core6.jpg)
 
 ### Match by Path
 This test counts the number of items found in a specific directory.  This test will also compute cumulative totals found for each directory that is scanned.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core7.jpg)
+![screen shot](core7.jpg)
 
 ### Count by Type and Directory
 This test counts the number of items found in a specific directory.  This test will also compute cumulative totals found for each directory that is scanned.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core8.jpg)
+![screen shot](core8.jpg)
 
 ### Random Sampling Mil 105E
 This test will return a list of files in random order for QC processing.
@@ -51,7 +51,7 @@ Select the AQL (acceptable quality level) target for your test.
 This rule will generate a random sample of the appropriate size based on the number of files found.
 See http://en.wikipedia.org/wiki/MIL-STD-105 for an explaination.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core9.jpg)
+![screen shot](core9.jpg)
 
 Using the Filter and Export capabilities of the File Analyzer, a random sampling can be exported for use in a quality control process.
 
@@ -61,7 +61,7 @@ The File Analzyer can be re-compiled to allow the actual re-name to take place.
 
 This code is provided as an example of how to create a file name validation routine in the File Analyzer.  A robust set of pattern matching can be applied to ensure that a collection of files conform to naming standards.  When files within a driectory should contain a numeric sequence, pattern matching can be performed to ensure that there are no breaks in sequence.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/core10.jpg)
+![screen shot](core10.jpg)
 
     class LowercaseTest extends NameValidationTest {
 

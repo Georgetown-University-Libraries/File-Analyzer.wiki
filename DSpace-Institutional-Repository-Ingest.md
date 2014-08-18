@@ -7,26 +7,26 @@
 
 ## Create Ingest Inventory
 ### Scan file system for assets to be ingested 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Stories/Georgetown/ingest1.jpg)
+![screen shot](ingest1.jpg)
 ### Export an inventory spreadsheet and author metadata
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Stories/Georgetown/ingest2.jpg)
+![screen shot](ingest2.jpg)
 
 ## Generate DSpace Ingest folders from the inventory spreadsheet
 ### Import the inventory file
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Stories/Georgetown/ingest3.jpg)
+![screen shot](ingest3.jpg)
 
 ### Review the ingest folder assembly status
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/Stories/Georgetown/ingest4.jpg)
+![screen shot](ingest4.jpg)
 
 ## Generate DSpace Ingest folders from ProQuest ETD files
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/dspace/etd1.jpg)
+![screen shot](etd1.jpg)
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/dspace/etd2.jpg)
+![screen shot](etd2.jpg)
 
 ## Convert ETD Metadata (in DSpace) to MARC
 
 Using a DSpace metadata export as input, use the following task to generate MARC records.
 
-![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/dspace/marc1.jpg)
+![screen shot](etdmarc1.jpg)
 
 Marc XML record files will be generated for each item.  A consolidate XML file will be created for the entire collection.
