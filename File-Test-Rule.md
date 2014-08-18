@@ -8,7 +8,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 
 ##Components of a File Test
 ### Name and description: explains the File Test to a user
-![screen shot](FileTest/FT1.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/FT1.jpg)
 
     public class NameChecksum extends DefaultFileTest {
     
@@ -26,7 +26,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
 
 
 ### Filters: determine the files that the test will operate upon
-![screen shot](FileTest/FT2.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/FT2.jpg)
 
     public void initFilters() {
         initAllFilters();
@@ -42,7 +42,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
     }
 
 ### Properties: runtime parameters that the user can pass to the File Test
-![screen shot](FileTest/FT3.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/FT3.jpg)
 
     public static final String ALGORITHM = "Algorithm";
     static enum Algorithm {
@@ -66,7 +66,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
     }
 
 ### Result Stats: defines the resulting information that will be displayed to the user (as a table)
-![screen shot](FileTest/FT4.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/FT4.jpg)
 
     public Stats createStats(String key){ 
         return ChecksumStats.Generator.INSTANCE.create(key);
@@ -97,7 +97,7 @@ The File Analyzer tool can be run as a GUI in which the results are displayed in
     }
 
 ### Result Key: defines the unique key value that will be saved for each file (or set of files) that is processed
-![screen shot](FileTest/FT5.jpg)
+![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/FileTest/FT5.jpg)
 
     public String getKey(File f) {
         return getRelPath(f);

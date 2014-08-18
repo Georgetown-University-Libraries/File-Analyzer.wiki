@@ -6,15 +6,15 @@ The purpose of this rule is to validate the contents of Marc files created by a 
 
 #### Select the Outsourced MARC Validation Import Rule
 
-![](Marc/outsourced-01.png)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/outsourced-01.png)
 
 #### Set runtime options (set local cataloging agencies)
 
-![](Marc/outsourced-02.png)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/outsourced-02.png)
 
 #### Review the report
 
-![](Marc/outsourced-03.png)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/outsourced-03.png)
 
 ### Marc Encoding Check (code still in beta)
 
@@ -22,18 +22,18 @@ The purpose of this rule is to identify the encoding of Marc records prior to up
 
 #### Select the Marc Encoding Check Import Rule
 
-![](Marc/marc4.jpg)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc4.jpg)
 
 #### Review the generated report
 
-![](Marc/marc5.jpg)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marc5.jpg)
 
 ### Marc Record Validator
 
 The Marc Record Validator checks for common issues before importing Marc Records into III's ILS (Millenium, Sierra). It checks fields 949 (item record, including various sub-fields), 960 (order record), 980 (invoice record), and 935 (matching point).
 
-![](Marc/marcva-01.png)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marcva-01.png)
 
 #### Review the generated report
 
-![](Marc/marcva-02.png)
+![](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/Marc/marcva-02.png)
