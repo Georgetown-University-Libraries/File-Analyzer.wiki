@@ -9,19 +9,19 @@ This rule will import a delimited file (comma separated, tab separated, etc).  P
 This rule will parse each line of a file and add it to the results table.
 This rule requires an understanding of regular expressions.
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/corei1.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/corei1.jpg)
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/corei2.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/corei2.jpg)
 
 ### Multi Parser
 
 This rule will parse each line of a file against a sequence of regular expressions.  Resulting values are stored in named matching groups.  The sequence of patterns to apply to the file are stored in a rule file.
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi1.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/multi1.jpg)
 
 On the properties tab, indicate the location of your Parser Rule File.
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi2.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/multi2.jpg)
 
 Here is a sample Parser Rule File
 
@@ -52,16 +52,16 @@ If you run this rule against the following test data
 
 The resulting data will be displayed based on the named groups that were defined.
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/multi3.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/multi3.jpg)
 
 Note: the sample files used in this example are available [here](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data/tree/master/MultiParser).
 
 ### Count Key
 Count the number of times a key value appears in a file.
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/corei3.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/corei3.jpg)
 
-![screen shot](https://raw.github.com/Georgetown-University-Libraries/File-Analyzer/gh-pages/doc/WikiScreenShots/core/corei4.jpg)
+![screen shot](/Georgetown-University-Libraries/File-Analyzer/wiki/core/corei4.jpg)
 
 ### Counter Compliance - CSV
 
