@@ -11,7 +11,7 @@ See [[User Interface Overview]] for user instructions.
 
 ### What you might want to do with each file
 
-![screen shot](./Overview/Slide2.JPG)
+![screen shot](/Overview/Slide2.JPG)
 
 ### The File Analyzer can scan your files and perform a [[File Test Rule]] on each file
 
