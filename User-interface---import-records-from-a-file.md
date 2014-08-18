@@ -1,6 +1,6 @@
 Return to [[User Interface Overview]]
 
-![File Test Overview](Slide6.JPG)
+[[overview-slide6.JPG]]
 
 The Import tab allows a user to select a single file to act upon.
 

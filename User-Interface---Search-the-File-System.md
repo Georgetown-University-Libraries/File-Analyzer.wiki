@@ -2,7 +2,7 @@ Return to [[User Interface Overview]]
 
 The **Criteria Tab** is used to Search the File System
 
-![File Test Overview](Slide3.JPG)
+[[overview-slide3.JPG]]
 
 #### The Criteria tab allows a user to apply a rule against a set of files.
 
