@@ -2,6 +2,7 @@
 * [[File Analyzer Component Packages]]
 * [[Installation instructions]]
 * [[File Analyzer Stories]]
+* [[File Analyzer Uses - Georgetown University]]
 * [[Latest Features]]
 * [[User Interface Overview]]
 * [[Command Line Interface]]
