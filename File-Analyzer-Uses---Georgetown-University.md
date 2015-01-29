@@ -13,19 +13,6 @@ For some tasks, the code is so institution specific that the task code is imprac
 * [[FileAnalyzer at Georgetown - Solutions for Special Collections]]
 * [[FileAnalyzer at Georgetown - Solutions for Preservation]]
 
-## Solutions for Digital Services
-
-
-## Solutions for Library Systems 
-Note that the following rules are not distributed with the File Analyzer code base.
-
-### Patron File Processing
-
-## Solutions for Access Services
-
-### Reporting Library Fines Across the University
-![screen shot](GU2.jpg)
-
 ## Solutions for Technical Services
 
 ### Converting ILS Invoice Data to the University Accounting System
