@@ -1,24 +1,24 @@
 # Training Outline
 * File Analyzer Overview 
-* Demonstration of basic application capabilities (applicable to all implementations)
-* Customizing the FileAnalyzer for every department in the library
+* Demonstration of Basic FileAnalyzer Tasks
+* Customizing the FileAnalyzer for Every Department in the Library
 ** Stories from Georgetown University
-* Coding a File Analyzer 
+* Coding a File Analyzer Task
 * Discussion: What ideas do you have for the applciation?
 * Try it yourself (optional)
 
-# Installation Notes (Optional)
+## Installation Notes (Optional)
 The following preparation tasks will allow you to follow along with the training presentation.  Since some session attendees may not have computers available or may not have the required software installed, this step will be optional.
 
 1. Install and build the File Analyzer (required): [[Installation instructions]]
 1. A Java IDE is recommended for last portion of the pre-conference.  If you do not already have a Java IDE available, consider installing the Eclipse Standard Edition: https://www.eclipse.org/downloads/
 
 
-## Overview Documentation
+# File Analyzer Overview
 
 * [File Analyzer Documentation](http://georgetown-university-libraries.github.io/File-Analyzer/)
 
-## Demonstration of basic tasks
+# Demonstration of Basic FileAnalyzer Tasks
 
 User documentation is available at the link listed above.
 
@@ -30,19 +30,11 @@ User documentation is available at the link listed above.
 * [[User interface - import records from a file]]
 * [[User interface - Merging and Comparing Results]]
 
-## Demonstration of Customized File Analyzer Rules 
+# Customizing the FileAnalyzer for every department in the library
 
-* Image Properties
-* Page Count
-* Counter compliant report validation
-* Output to Bursar processing*
-* Invoice processing*
-* Identify digital derivatives
-* ETD Processing for DSpace ingest
+* [[File-Analyzer-Uses---Georgetown-University]]
 
-_*institution specific solution_
-
-## Discussion: Your ideas for future enhancements
+# Coding a File Analyzer Task
 
 ## Creating a File Test Rule or a File Import Rule
 * [[Coding new File Test Rules and new File Import Rules]]
@@ -65,7 +57,9 @@ _The project to be implemented will be determined by the interest of the group._
 * [Enhance the Page Count Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/PageCount.java)
 * Some sample PDF's: http://code4lib.org/conference/2009/schedule (download a handful from the bottom of the page)
 
-## Try it yourself
+# Discussion: What ideas do you have for the applciation?
+
+# Try it yourself
 
 Sample data files corresponding to these exercises will be provided at the start of the pre-conference session.
 Download the [exercise test files](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data/archive/master.zip) from [GitHub](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data).  Extract the contents of the zip file after you download it.
