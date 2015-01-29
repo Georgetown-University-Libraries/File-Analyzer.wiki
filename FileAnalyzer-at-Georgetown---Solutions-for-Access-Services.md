@@ -1,5 +1,5 @@
 [[File-Analyzer-Uses---Georgetown-University]]
 ***
 ### Reporting Library Fines Across the University
-![screen shot](GU2.jpg)
+![screen shot](File Analyzer Image - Bursar Fines.jpg)
 ### Identifying Obsolete Patrons
