@@ -1,5 +1,6 @@
 # Installation Notes
 The following preparation tasks will allow you to follow along with the training presentation.  Since some session attendees may not have computers available or may not have the required software installed, this step will be optional.
+
 1. Install and build the File Analyzer (required): [[Installation instructions]]
 1. A Java IDE is recommended for last portion of the pre-conference.  If you do not already have a Java IDE available, consider installing the Eclipse Standard Edition: https://www.eclipse.org/downloads/
 
