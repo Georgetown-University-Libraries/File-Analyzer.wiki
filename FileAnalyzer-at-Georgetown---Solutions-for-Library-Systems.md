@@ -6,3 +6,4 @@ This rule applies library specific business rules to patron files when importing
 ![screen shot](GU1.jpg)
 
 ### Validating Institution Specific Marc Fields
+* [Validating Institution Specific Marc Rules](Marc-File-Analyzer-Package-Contents#marc-record-validator)
