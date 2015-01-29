@@ -1,5 +1,7 @@
 Analyze a number of reports for [Counter Compliance](http://www.projectcounter.org/)
 
+![](File Analyzer Image - Counter Compliance.jpg)
+
 ![screen-shot](counteri1.png)
 
 If an error is fixable, the report will indicate that the fix was applied.  The fix will be applied to a copy of the input file.
