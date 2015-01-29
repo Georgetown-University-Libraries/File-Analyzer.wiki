@@ -30,6 +30,8 @@ The purpose of this rule is to identify the encoding of Marc records prior to up
 
 ### Marc Record Validator
 
+![](File Analyzer Image - Marc Validation.jpg)
+
 The Marc Record Validator checks for common issues before importing Marc Records into III's ILS (Millenium, Sierra). It checks fields 949 (item record, including various sub-fields), 960 (order record), 980 (invoice record), and 935 (matching point).
 
 ![](marcva-01.png)
