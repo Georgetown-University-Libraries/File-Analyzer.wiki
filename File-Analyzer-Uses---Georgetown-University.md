@@ -8,7 +8,7 @@ For some tasks, the code is so institution specific that the task code is imprac
 * [[FileAnalyzer at Georgetown - Solutions for Library Systems]]
 * [[FileAnalyzer at Georgetown - Solutions for Access Services]]
 * [[FileAnalyzer at Georgetown - Solutions for Acquisitions]]
-* FileAnalyzer at Georgetown - Solutions for E-Resources (See [[Counter-Compliant-Reports]])
+* [[FileAnalyzer at Georgetown - Solutions for E-Resources]] 
 * [[FileAnalyzer at Georgetown - Solutions for Metadata Services]]
 * [[FileAnalyzer at Georgetown - Solutions for Special Collections]]
 * [[FileAnalyzer at Georgetown - Solutions for Preservation]]
