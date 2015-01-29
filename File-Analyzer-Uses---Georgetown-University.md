@@ -13,3 +13,8 @@ For some tasks, the code is so institution specific that the task code is imprac
 * [[FileAnalyzer at Georgetown - Solutions for Special Collections]]
 * [[FileAnalyzer at Georgetown - Solutions for Preservation]]
 * [[FileAnalyzer at Georgetown - Solutions for Library Administration]]
+
+The Georgetown FileAnalyzer application is available to all staff at the main library.  This version of the application contains institution-specific rules that are not included in the GitHub distribution.
+
+A distributed copy of the application is available to selected staff at other Georgetown libraries.
+
