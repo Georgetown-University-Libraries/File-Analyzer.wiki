@@ -12,9 +12,3 @@ For some tasks, the code is so institution specific that the task code is imprac
 * [[FileAnalyzer at Georgetown - Solutions for Metadata Services]]
 * [[FileAnalyzer at Georgetown - Solutions for Special Collections]]
 * [[FileAnalyzer at Georgetown - Solutions for Preservation]]
-
-## Solutions for Technical Services
-
-### Converting ILS Invoice Data to the University Accounting System
-The university is migrating to a new accounting system.  The ILS invoicing system cannot support the level of detail required by the new accounting system.  The Georgetown University Library has written a custom File Analyzer rule to map legacy accounting codes into the fully qualified accounting records required by the new accounting system.
-
