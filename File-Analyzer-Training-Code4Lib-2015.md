@@ -1,15 +1,18 @@
-# Installation Notes
+# Training Outline
+* File Analyzer Overview 
+* Demonstration of basic application capabilities (applicable to all implementations)
+* Customizing the FileAnalyzer for every department in the library
+** Stories from Georgetown University
+* Coding a File Analyzer 
+* Discussion: What ideas do you have for the applciation?
+* Try it yourself (optional)
+
+# Installation Notes (Optional)
 The following preparation tasks will allow you to follow along with the training presentation.  Since some session attendees may not have computers available or may not have the required software installed, this step will be optional.
 
 1. Install and build the File Analyzer (required): [[Installation instructions]]
 1. A Java IDE is recommended for last portion of the pre-conference.  If you do not already have a Java IDE available, consider installing the Eclipse Standard Edition: https://www.eclipse.org/downloads/
 
-# Training Outline
-* File Analyzer Overview
-* Demonstration of basic application capabilities
-* Demonstration of highly customized File Analyzer Rules
-* Coding a File Analyzer rule
-* Try it yourself (for those who have the installation available)
 
 ## Overview Documentation
 
