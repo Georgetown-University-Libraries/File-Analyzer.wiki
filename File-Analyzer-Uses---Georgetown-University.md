@@ -2,6 +2,8 @@
 
 The Georgetown University Library has developed FileAnalyzer tasks for nearly every department within the library.  Where practical, code has been made available on GitHub.  
 
+![](File Analyzer Image - Overview.jpg)
+
 For some tasks, the code is so institution specific that the task code is impractical to share.  A narrative describing those custom solutions is outlined below.
 
 * [[FileAnalyzer at Georgetown - Solutions for Digital Services]]
