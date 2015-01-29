@@ -30,7 +30,7 @@ User documentation is available at the link listed above.
 * [[User interface - import records from a file]]
 * [[User interface - Merging and Comparing Results]]
 
-# Customizing the FileAnalyzer for every department in the library
+# Customizing the FileAnalyzer for Every Department in the Library
 
 * [[File-Analyzer-Uses---Georgetown-University]]
 
