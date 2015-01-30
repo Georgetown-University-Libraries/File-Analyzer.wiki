@@ -1,3 +1,5 @@
+![](File Analyzer Image - Checksums.jpg)
+
 ## Step 1: compute checksums on files
 ![screen-shot](vendor-i1.png)
 ![screen-shot](vendor-i2.png)
