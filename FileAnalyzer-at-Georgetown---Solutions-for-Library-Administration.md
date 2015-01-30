@@ -1,2 +1,11 @@
 [[File-Analyzer-Uses---Georgetown-University]]
 ***
+### Report Student Hours/Pay by Department
+
+![](File Analyzer Image - Student Hours.jpg)
+
+![](SCHours1.png)
+
+![](SCHours2.png)
+
+![](SCHours3.jpg)
