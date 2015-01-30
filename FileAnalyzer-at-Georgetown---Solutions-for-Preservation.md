@@ -11,6 +11,10 @@ This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/ba
 
 ### Identify Digital Derivatives
 
+Given the set of Digital Objects, find the complete sets of derivative objects. 
+
+![](File Analyzer Image - Identify Derivatives.jpg)
+
 * [[Identify Digital Derivatives]]
 
 ### Read Checksum Files
