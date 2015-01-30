@@ -1,10 +1,9 @@
 # Training Outline
 * File Analyzer Overview 
-* Demonstration of Basic File Analyzer Tasks
-* Customizing the File Analyzer for Every Department in the Library
-** Stories from Georgetown University
-* Coding a File Analyzer Task
-* Discussion: What ideas do you have for the applciation?
+* Demonstration of Basic FileAnalyzer Tasks
+* Customizing the FileAnalyzer for Every Department in the Library (Stories from Georgetown University Library)
+* Demonstration -- Coding a File Analyzer Task
+* Discussion -- What ideas do you have for the application?
 * Try it yourself (optional)
 
 ## Installation Notes (Optional)
@@ -34,7 +33,7 @@ User documentation is available at the link listed above.
 
 * [[File-Analyzer-Uses-at-Georgetown-University]]
 
-# Coding a File Analyzer Task
+# Demonstration -- Coding a File Analyzer Task
 
 ## Creating a File Test Rule or a File Import Rule
 * [[Coding new File Test Rules and new File Import Rules]]
@@ -57,7 +56,7 @@ _The project to be implemented will be determined by the interest of the group._
 * [Enhance the Page Count Task](https://github.com/Georgetown-University-Libraries/File-Analyzer/blob/master/demo/src/main/edu/georgetown/library/fileAnalyzer/filetest/PageCount.java)
 * Some sample PDF's: http://code4lib.org/conference/2009/schedule (download a handful from the bottom of the page)
 
-# Discussion: What ideas do you have for the applciation?
+# Discussion -- What ideas do you have for the applciation?
 
 # Try it yourself
 
