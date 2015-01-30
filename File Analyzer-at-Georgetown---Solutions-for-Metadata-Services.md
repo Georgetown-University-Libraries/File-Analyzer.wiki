@@ -12,7 +12,7 @@ The File Analyzer provided a convenient user interface for programmatic explorat
 
 ![](File Analyzer Image - Detect Marc Encoding.jpg)
 
-* [MARC Encoding Check](marc-encoding-check-code-still-in-beta)
+* [MARC Encoding Check](marc-encoding-check)
 
 ### Convert ETD Metadata to MARC Records
 
