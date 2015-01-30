@@ -11,3 +11,9 @@ This rule applies library specific business rules to patron files when importing
 ### Validating Institution Specific MARC Fields
 ![](File Analyzer Image - Marc Validation.jpg)
 * [Validating Institution Specific MARC Rules](marc-record-validator)
+
+### MARC Inventory and Serializer
+
+![](File Analyzer Image - Marc Inventory and Serializer.jpg)
+
+* [[MARC Inventory and Serializer]]
