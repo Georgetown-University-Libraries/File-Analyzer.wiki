@@ -1,10 +1,10 @@
 [[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
 
-### Art Item Migration from Excel to Embark
+### Art Item Migration from Excel to EmbARK
 
-The Georgetown University Library consolidated item records for the university's art collections into Embark.
-Before this project was completed, 13,621 objects were described outside of Embark in 13 input spreadsheets.  Across these input spreadsheets, 340 unique column mappings existed which mapped to roughly 100 unique Embark fields (across 11 distincte Embark object types).  The FileAnalyzer user interface was utilized for iterative quality control during the data migration and normalization effort.
+The Georgetown University Library consolidated item records for the university's art collections into EmbARK.
+Before this project was completed, 13,621 objects were described outside of EmbARK in 13 input spreadsheets.  Across these input spreadsheets, 340 unique column mappings existed which mapped to roughly 100 unique EmbARK fields (across 11 distinct EmbARK object types).  The FileAnalyzer user interface was utilized for iterative quality control during the data migration and normalization effort.
 
 ![](File Analyzer Image - Embark Ingest.jpg)
 
