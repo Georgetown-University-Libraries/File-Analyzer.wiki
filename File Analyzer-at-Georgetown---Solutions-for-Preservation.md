@@ -1,4 +1,4 @@
-[[File-Analyzer-Uses-at-Georgetown-University]]
+[[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
 
 ### BagIt Automation

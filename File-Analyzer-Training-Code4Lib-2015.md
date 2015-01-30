@@ -31,7 +31,7 @@ User documentation is available at the link listed above.
 
 # Customizing the File Analyzer for Every Department in the Library
 
-* [[File-Analyzer-Uses-at-Georgetown-University]]
+* [[File-Analyzer-Use-Cases-at-Georgetown-University]]
 
 # Demonstration -- Coding a File Analyzer Task
 

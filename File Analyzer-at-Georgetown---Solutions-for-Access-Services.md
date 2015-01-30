@@ -1,4 +1,4 @@
-[[File-Analyzer-Uses-at-Georgetown-University]]
+[[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
 ### Reporting Library Fines Across the University
 ![screen shot](File Analyzer Image - Bursar Fines.jpg)

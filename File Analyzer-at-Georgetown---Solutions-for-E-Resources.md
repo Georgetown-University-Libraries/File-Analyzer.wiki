@@ -1,4 +1,4 @@
-[[File-Analyzer-Uses-at-Georgetown-University]]
+[[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
 While attempting to aggregate usage statistics from e-resources vendors, the Georgetown University Electronic Resources team discovered that many vendor-provided files were did not fully conform to the Counter standard.  
 

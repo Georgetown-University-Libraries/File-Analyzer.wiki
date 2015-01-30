@@ -1,4 +1,4 @@
-[[File-Analyzer-Uses-at-Georgetown-University]]
+[[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
 The File Analyzer provided a convenient user interface for programmatic exploration of Marc records.  Tools were created for the Metadata Services team.
 

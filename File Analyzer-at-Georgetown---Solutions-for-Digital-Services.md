@@ -1,4 +1,4 @@
-[[File-Analyzer-Uses-at-Georgetown-University]]
+[[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
 ![DigitalGeorgetown](https://repository.library.georgetown.edu/themes/GU-base-theme/images/dg-logo-100.png)
 
