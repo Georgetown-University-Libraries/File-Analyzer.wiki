@@ -17,6 +17,8 @@ Given the set of Digital Objects, find the complete sets of derivative objects.
 
 * [[Identify Digital Derivatives]]
 
-### Read Checksum Files
+### Checksum Tools
+
+![](File Analyzer Image - Checksums.jpg)
 
 * [[Read checksum files]] 
