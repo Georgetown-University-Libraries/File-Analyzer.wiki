@@ -5,6 +5,9 @@ The FileAnalyzer provided a convenient user interface for programmatic explorati
 ![](File Analyzer Image - Outsourced Marc Validation.jpg)
 
 * [Outsourced Marc Record Validation](Marc-File-Analyzer-Package-Contents#outsourced-marc-record-validation)
+
+![](File Analyzer Image - Detect Marc Encoding.jpg)
+
 * [Marc Encoding Check](Marc-File-Analyzer-Package-Contents#marc-encoding-check-code-still-in-beta)
 
 ![](File Analyzer Image - Ingest Tools ETD Marc.jpg)
