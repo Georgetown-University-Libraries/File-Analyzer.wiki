@@ -7,18 +7,10 @@
 * [Running the Bulk Ingest Process (Prezi)](http://prezi.com/cigoderbzi2g/dspace-ingest-via-file-analyzer/?kw=view-cigoderbzi2g&rc=ref-16497460)
 * [Open Repositories Presentation Describing this Process](http://or2013.net/sessions/focus-your-content-not-ingesting-your-content)
 
-## Create Ingest Inventory
-### Scan file system for assets to be ingested 
-![screen shot](ingest1.jpg)
-### Export an inventory spreadsheet and author metadata
-![screen shot](ingest2.jpg)
-
-## Generate DSpace Ingest folders from the inventory spreadsheet
-### Import the inventory file
-![screen shot](ingest3.jpg)
-
-### Review the ingest folder assembly status
-![screen shot](ingest4.jpg)
+## Tasks
+* [[Create Ingest Folders for a Set of Files]]
+* [[Generate DSpace Ingest folders from ProQuest ETD files]]
+* [[Convert ETD Metadata (in DSpace) to MARC]]
 
 ## Generate DSpace Ingest folders from ProQuest ETD files
 ![screen shot](etd1.jpg)
