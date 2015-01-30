@@ -4,17 +4,3 @@ Georgetown University has created a version of the File Analyzer that reads and 
 * [[Outsourced MARC Record Validation]]
 * [[MARC Encoding Check]]
 * [[MARC Record Validator]]
-
-
-
-### MARC Record Validator
-
-![](File Analyzer Image - Marc Validation.jpg)
-
-The MARC Record Validator checks for common issues before importing MARC Records into III's ILS (Millenium, Sierra). It checks fields 949 (item record, including various sub-fields), 960 (order record), 980 (invoice record), and 935 (matching point).
-
-![](marcva-01.png)
-
-#### Review the generated report
-
-![](marcva-02.png)
