@@ -1,4 +1,4 @@
-[[File-Analyzer-Uses---Georgetown-University]]
+[[File-Analyzer-Uses-at-Georgetown-University]]
 ***
 ### Report Student Hours/Pay by Department
 

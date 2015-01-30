@@ -34,7 +34,7 @@ Georgetown University has created a version of the File Analyzer that reads and 
 ### Custom Packages
 An institution can create their own module containing highly customized rules.
 
-#### Create Your Own FileAnalyzer
+#### Create Your Own File Analyzer
     public class GUFileAnalyzer extends DirectoryTable {
 
     public GUFileAnalyzer(File f, boolean modifyAllowed) {

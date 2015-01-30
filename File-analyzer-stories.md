@@ -5,8 +5,8 @@ The File Analyzer has been used to solve a number of problems.  Read the stories
 * [[DSpace Institutional Repository Ingest]] Screenshots
 * [[Counter Compliant Reports]] Validation and Correction
 * [[Marc File Analyzer Package Contents]]
-* [[File Analyzer Uses - Georgetown University]]
-* [[File Analyzer Uses - State Library of South Carolina]]
+* [[File Analyzer Uses at Georgetown University]]
+* [[File Analyzer Uses at State Library of South Carolina]]
 * Digitization Support: [[BagIt Automation]]
 * Digitization Support: [[Identify Digital Derivatives]]
 * Digitization Support: [[Read checksum files]] 

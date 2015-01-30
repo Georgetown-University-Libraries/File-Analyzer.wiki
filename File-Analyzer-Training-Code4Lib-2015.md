@@ -1,7 +1,7 @@
 # Training Outline
 * File Analyzer Overview 
-* Demonstration of Basic FileAnalyzer Tasks
-* Customizing the FileAnalyzer for Every Department in the Library
+* Demonstration of Basic File Analyzer Tasks
+* Customizing the File Analyzer for Every Department in the Library
 ** Stories from Georgetown University
 * Coding a File Analyzer Task
 * Discussion: What ideas do you have for the applciation?
@@ -18,7 +18,7 @@ The following preparation tasks will allow you to follow along with the training
 
 * [File Analyzer Documentation](http://georgetown-university-libraries.github.io/File-Analyzer/)
 
-# Demonstration of Basic FileAnalyzer Tasks
+# Demonstration of Basic File Analyzer Tasks
 
 User documentation is available at the link listed above.
 
@@ -30,9 +30,9 @@ User documentation is available at the link listed above.
 * [[User interface - import records from a file]]
 * [[User interface - Merging and Comparing Results]]
 
-# Customizing the FileAnalyzer for Every Department in the Library
+# Customizing the File Analyzer for Every Department in the Library
 
-* [[File-Analyzer-Uses---Georgetown-University]]
+* [[File-Analyzer-Uses-at-Georgetown-University]]
 
 # Coding a File Analyzer Task
 
