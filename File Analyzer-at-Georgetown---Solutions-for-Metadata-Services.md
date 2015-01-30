@@ -18,4 +18,4 @@ The File Analyzer provided a convenient user interface for programmatic explorat
 
 ![](File Analyzer Image - Ingest Tools ETD Marc.jpg)
 
-* [Convert ETD Metadata to MARC Records](convert-etd-metadata-in-dspace-to-marc)
+* [Convert ETD Metadata to MARC Records](Convert-ETD-Metadata-%28in-DSpace%29-to-MARC)
