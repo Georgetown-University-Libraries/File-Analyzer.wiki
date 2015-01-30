@@ -8,4 +8,6 @@ Before this project was completed, 13,621 objects were described outside of Emba
 
 ![](File Analyzer Image - Embark Ingest.jpg)
 
+The FileAnalyzer presented the user with a couple dozen filters that allowed the user to identify missing data, mismatched data, and data format errors.
+
 ![](SCEmbark.png)
