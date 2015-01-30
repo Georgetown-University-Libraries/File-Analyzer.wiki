@@ -10,4 +10,4 @@ Using a DSpace metadata export as input, use the following task to generate MARC
 
 ![screen shot](etdmarc1.jpg)
 
-MARC XML record files will be generated for each item.  A consolidate XML file will be created for the entire collection.
+MARC XML record files will be generated for each item.  A consolidated XML file will be created for the entire collection.
