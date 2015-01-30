@@ -17,3 +17,9 @@ Georgetown University has created a version of the File Analyzer that reads and 
 ![](File Analyzer Image - Ingest Tools ETD Marc.jpg)
 
 * [Convert ETD Metadata to MARC Records](Convert-ETD-Metadata-%28in-DSpace%29-to-MARC)
+
+### MARC Inventory and Serializer
+
+![](File Analyzer Image - Marc Inventory and Serializer.jpg)
+
+* [[MARC Inventory and Serializer]]
