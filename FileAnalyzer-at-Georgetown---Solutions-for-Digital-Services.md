@@ -4,6 +4,8 @@
 
 [DigitalGeorgetown](https://repository.library.georgetown.edu/) is the institutional repository of Georgetown University.  DigitalGeorgetown is built upon [DSpace](http://dspace.org/), and open-source repository platform.  The [Georgetown University Library](library.georgetown.edu) has automated a number of ingest workflows for this repository.  
 
+The development of these tools allowed the Georgetown University Library to process a significant backlog of content that needed to be ingested into the Institutional Repository.  These processes are routinely run for new ETD's generated each semester and for each new digitization project that is completed.
+
 ## DSpace Institutional Repository Ingest
 
 * See [[DSpace Institutional Repository Ingest]] 
