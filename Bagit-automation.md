@@ -1,5 +1,7 @@
 This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/bagit-java/) functionality through the File Analyzer.  This rule was designed for users who perform other digitization tasks using the File Analyzer.
 
+![](File Analyzer Image - BagIt Automation.jpg)
+
 ## Verify Bag
 Given an existing Bag, verify that the integrity of the Bag contents.
 ![screen-shot](bagi1.png)
