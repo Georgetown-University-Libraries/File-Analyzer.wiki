@@ -4,7 +4,7 @@ The File Analyzer has been used to solve a number of problems.  Read the stories
 
 * [[DSpace Institutional Repository Ingest]] Screenshots
 * [[Counter Compliant Reports]] Validation and Correction
-* [[Marc File Analyzer Package Contents]]
+* [[MARC File Analyzer Package Contents]]
 * [[File Analyzer Use Cases at Georgetown University]]
 * [[File Analyzer Use Cases at State Library of South Carolina]]
 * Digitization Support: [[BagIt Automation]]

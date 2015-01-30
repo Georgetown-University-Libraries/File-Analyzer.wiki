@@ -43,8 +43,8 @@ _The project to be implemented will be determined by the interest of the group._
 
 **Parse MARC records and validate custom business logic**
 
-* [Marc-File-Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer)
-* Sample Marc files: https://archive.org/details/unc_catalog_marc
+* [MARC-File-Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer)
+* Sample MARC files: https://archive.org/details/unc_catalog_marc
 
 **Analyze Digital Image Properties**
 
