@@ -6,13 +6,13 @@ The File Analyzer provided a convenient user interface for programmatic explorat
 
 ![](File Analyzer Image - Outsourced Marc Validation.jpg)
 
-* [Outsourced MARC Record Validation](Marc-File-Analyzer-Package-Contents#outsourced-marc-record-validation)
+* [Outsourced MARC Record Validation](outsourced-marc-record-validation)
 
 ### MARC File Encoding Validation
 
 ![](File Analyzer Image - Detect Marc Encoding.jpg)
 
-* [MARC Encoding Check](Marc-File-Analyzer-Package-Contents#marc-encoding-check-code-still-in-beta)
+* [MARC Encoding Check](marc-encoding-check-code-still-in-beta)
 
 ### Convert ETD Metadata to MARC Records
 
