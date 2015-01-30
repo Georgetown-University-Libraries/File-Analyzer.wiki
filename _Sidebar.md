@@ -8,3 +8,5 @@
 * [[Command Line Interface]]
 * [[Batch Processing]]
 * [[Coding new File Test Rules and new File Import Rules]]
+***
+* [[File-Analyzer-Training-Code4Lib-2015]]
