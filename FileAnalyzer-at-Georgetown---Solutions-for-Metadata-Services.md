@@ -6,4 +6,7 @@ The FileAnalyzer provided a convenient user interface for programmatic explorati
 
 * [Outsourced Marc Record Validation](Marc-File-Analyzer-Package-Contents#outsourced-marc-record-validation)
 * [Marc Encoding Check](Marc-File-Analyzer-Package-Contents#marc-encoding-check-code-still-in-beta)
+
+![](File Analyzer Image - Ingest Tools ETD Marc.jpg)
+
 * [Convert ETD Metadata to Marc Records](DSpace-Institutional-Repository-Ingest#convert-etd-metadata-in-dspace-to-marc)
