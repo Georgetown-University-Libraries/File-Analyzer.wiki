@@ -20,6 +20,8 @@ The purpose of this rule is to validate the contents of Marc files created by a 
 
 ### Marc Encoding Check (code still in beta)
 
+![](File Analyzer Image - Detect Marc Encoding.jpg)
+
 The purpose of this rule is to identify the encoding of Marc records prior to upload into an ILS system.  If a file contains a mixture of encoding (Marc8 and Unicode), the program will split the input file into an output file for each encoding scheme.
 
 #### Select the Marc Encoding Check Import Rule
