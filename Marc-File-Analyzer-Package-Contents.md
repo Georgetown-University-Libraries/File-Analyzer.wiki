@@ -6,19 +6,6 @@ Georgetown University has created a version of the File Analyzer that reads and 
 * [[MARC Record Validator]]
 
 
-### MARC Encoding Check
-
-![](File Analyzer Image - Detect Marc Encoding.jpg)
-
-The purpose of this rule is to identify the encoding of MARC records prior to upload into an ILS system.  If a file contains a mixture of encoding (MARC8 and Unicode), the program will split the input file into an output file for each encoding scheme.
-
-#### Select the MARC Encoding Check Import Rule
-
-![](marc4.jpg)
-
-#### Review the generated report
-
-![](marc5.jpg)
 
 ### MARC Record Validator
 
