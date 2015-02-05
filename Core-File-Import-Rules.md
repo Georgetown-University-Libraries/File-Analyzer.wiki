@@ -63,6 +63,8 @@ Count the number of times a key value appears in a file.
 
 ![screen shot](corei4.jpg)
 
+![](Count Key Dedup.jpg)
+
 ### Counter Compliance - CSV
 
 In the core package, the Counter Compliance tests apply only to text files.  Use the updated version in the Demo package to parse XLSX files as well.  The Counter Compliance Importer operates on a single file rather than on a collection of files.
