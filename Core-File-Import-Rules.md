@@ -63,6 +63,8 @@ Count the number of times a key value appears in a file.
 
 ![screen shot](corei4.jpg)
 
+#### Optionally, this rule can be used to generate de-duplicate file sets for the input file
+
 ![](Count Key Dedup.jpg)
 
 ### Counter Compliance - CSV
