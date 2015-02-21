@@ -1,3 +1,6 @@
+### Sample DSpace Metadata Registry as JSON
+Note that the description, element, and qualifier fields are for informational purposes.
+
     [  
     {  
       "prefix":"dc",
@@ -425,34 +428,6 @@
       "prefix":"gu",
       "namespace":"http:\/\/library.georgetown.edu\/digital-georgetown\/terms",
       "fields":[  
-         {  
-            "name":"gu.angelica.artist-comment",
-            "element":"angelica",
-            "qualifier":"artist-comment"
-         },
-         {  
-            "name":"gu.angelica.folder-set",
-            "element":"angelica",
-            "description":"folder and set info",
-            "qualifier":"folder-set"
-         },
-         {  
-            "name":"gu.angelica.id",
-            "element":"angelica",
-            "description":"database id from SQL Server",
-            "qualifier":"id"
-         },
-         {  
-            "name":"gu.angelica.sitter-comment",
-            "element":"angelica",
-            "qualifier":"sitter-comment"
-         },
-         {  
-            "name":"gu.angelica.worknum",
-            "element":"angelica",
-            "description":"The non-unique Angelica field referred to as Record ID in the UI",
-            "qualifier":"worknum"
-         },
          {  
             "name":"gu.embargo.custom-date",
             "element":"embargo",
