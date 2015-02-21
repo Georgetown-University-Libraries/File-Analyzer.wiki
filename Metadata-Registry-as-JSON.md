@@ -1,5 +1,5 @@
-   [  
-   {  
+    [  
+    {  
       "prefix":"dc",
       "namespace":"http:\/\/dublincore.org\/documents\/dcmi-terms\/",
       "fields":[  
@@ -420,8 +420,8 @@
             "description":"Nature or genre of content."
          }
       ]
-   },
-   {  
+    },
+    {  
       "prefix":"gu",
       "namespace":"http:\/\/library.georgetown.edu\/digital-georgetown\/terms",
       "fields":[  
@@ -472,5 +472,5 @@
             "qualifier":"terms"
          }
       ]
-   }
-   ]
+    }
+    ]
