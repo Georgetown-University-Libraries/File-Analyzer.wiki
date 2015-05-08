@@ -9,7 +9,9 @@ See [[User Interface Overview]] for user instructions.
 
 [[overview-slide1.jpg]]
 
-[![Demonstration Video of a Directory Traversal](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
+#### Demonstration Video: Analyzing Files within a Directory
+[![Demonstration Video](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
+
 ### What you might want to do with each file
 
 [[overview-slide2.jpg]]
@@ -21,6 +23,9 @@ See [[User Interface Overview]] for user instructions.
 ### Imagine instead that you have a single file containing multiple records
 
 [[overview-slide4.jpg]]
+
+#### Demonstration Video: Analyzing Records within a File
+[![Demonstration Video](https://i.ytimg.com/vi/bXHSUgCWXmc/1.jpg)](http://www.youtube.com/watch?v=bXHSUgCWXmc)
 
 ### What you might want to do with this file of records
 
