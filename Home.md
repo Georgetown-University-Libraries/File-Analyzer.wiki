@@ -9,6 +9,7 @@ See [[User Interface Overview]] for user instructions.
 
 [[overview-slide1.jpg]]
 
+[![Demonstration Video of a Directory Traversal](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
 ### What you might want to do with each file
 
 [[overview-slide2.jpg]]
