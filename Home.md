@@ -5,35 +5,20 @@ The tasks that have been written into the File Analyzer code base have been opti
 See [[User Interface Overview]] for user instructions.
 
 ## Purpose of the File Analyzer
-### Imagine that you have a collection of files spread across multiple directories
 
-[[overview-slide1.jpg]]
+### The File Analyzer can scan files within a directory and perform a [[File Test Rule]] on each file
+
+[[overview-slide3.jpg]]
 
 #### Demonstration Video: Analyzing Files within a Directory
 [![Demonstration Video](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
 
-### What you might want to do with each file
+### The File Analyzer can analyze the records within a file and apply a [[File Import Rule]] against every record and generate a report
 
-[[overview-slide2.jpg]]
-
-### The File Analyzer can scan your files and perform a [[File Test Rule]] on each file
-
-[[overview-slide3.jpg]]
-
-### Imagine instead that you have a single file containing multiple records
-
-[[overview-slide4.jpg]]
+[[overview-slide6.jpg]]
 
 #### Demonstration Video: Analyzing Records within a File
 [![Demonstration Video](https://i.ytimg.com/vi/bXHSUgCWXmc/1.jpg)](http://www.youtube.com/watch?v=bXHSUgCWXmc)
-
-### What you might want to do with this file of records
-
-[[overview-slide5.jpg]]
-
-### The File Analyzer can apply an [[File Import Rule]] against every record and generate a report
-
-[[overview-slide6.jpg]]
 
 ### The results of multiple File Analyzer operations can be merged for comparison purposes
 
