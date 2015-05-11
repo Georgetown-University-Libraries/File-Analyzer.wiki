@@ -18,7 +18,7 @@ See [[User Interface Overview]] for user instructions.
 [[overview-slide6.jpg]]
 
 #### Demonstration Video: Analyzing Records within a File
-[![Demonstration Video](https://cloud.githubusercontent.com/assets/1111057/7546176/f68937f0-f58f-11e4-88d7-6a150f2df88a.png)](http://www.youtube.com/watch?v=bXHSUgCWXmc)
+[![Demonstration Video](https://cloud.githubusercontent.com/assets/1111057/7546176/f68937f0-f58f-11e4-88d7-6a150f2df88a.png)](http://www.youtube.com/watch?v=1I8n60ZrwHo)
 
 ### The results of multiple File Analyzer operations can be merged for comparison purposes
 
