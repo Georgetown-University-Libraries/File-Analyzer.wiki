@@ -7,7 +7,7 @@ The Core package contains [[File Test Rule]]s and [[File Import Rule]]s
 
 [[Core Package Contents]]
 
-### Demo Package - integrated with Apache Tika (for metadata extraction) and BagIt
+### Demo Package - integrated with Apache Tika (for metadata extraction), BagIt, and Marc4j
 The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 * that depend on external libraries
 * may not have applicability to multiple institutions
