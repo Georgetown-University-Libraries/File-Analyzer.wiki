@@ -14,7 +14,7 @@ The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 * demonstrate how to customize Core code to implement institution-specific business logic
 
 [[Demo Package Contents]]
-
+[[MARC File Analyzer Package Contents]]
 
 ### DSpace Package - automation of [DSpace](http://www.dspace.org) ingestion tasks
 Georgetown University has successfully automated a number of DSpace ingest tasks using the File Analyzer.
@@ -25,11 +25,6 @@ See [[DSpace Institutional Repository Ingest]] for an illustration of these tool
 * [Why Bulk Ingest Automation is Needed (Prezi)](http://prezi.com/wridwe2h0d4a/automating-dspace-folder-creation/?kw=view-wridwe2h0d4a&rc=ref-16497460)
 * [Running the Bulk Ingest Process (Prezi)](http://prezi.com/cigoderbzi2g/dspace-ingest-via-file-analyzer/?kw=view-cigoderbzi2g&rc=ref-16497460)
 * [Open Repositories Presentation Describing this Process](http://or2013.net/sessions/focus-your-content-not-ingesting-your-content)
-
-### MARC File Analyzer
-Georgetown University has created a version of the File Analyzer that reads and analyzes MARC records: [MARC File Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer).  This build of this component is not fully automated with Maven.  The build requires a manual download of the Marc4j library.
-
-[[MARC File Analyzer Package Contents]]
 
 ### Custom Packages
 An institution can create their own module containing highly customized rules.
