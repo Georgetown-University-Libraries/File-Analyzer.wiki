@@ -1,5 +1,3 @@
-Georgetown University has created a version of the File Analyzer that reads and analyzes Marc records: [Marc File Analyzer](https://github.com/Georgetown-University-Libraries/Marc-File-Analyzer).  This build of this component is not fully automated with Maven.  The build requires a manual download of the Marc4j library.
-
 ### Outsourced MARC Record Validation
 
 ![](File Analyzer Image - Outsourced Marc Validation.jpg)
