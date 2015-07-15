@@ -14,7 +14,8 @@ The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 * demonstrate how to customize Core code to implement institution-specific business logic
 
 [[Demo Package Contents]]
-[[MARC File Analyzer Package Contents]]
+
+[[Demo Package Contents Using Marc4j]]
 
 ### DSpace Package - automation of [DSpace](http://www.dspace.org) ingestion tasks
 Georgetown University has successfully automated a number of DSpace ingest tasks using the File Analyzer.
