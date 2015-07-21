@@ -35,5 +35,3 @@ Given an existing Directory Bag, verify that the integrity of the Bag contents.
 
 ![screen-shot](bagzv2.png)
 
-![screen-shot](bagzv3.png)
-
