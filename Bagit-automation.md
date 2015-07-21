@@ -29,4 +29,11 @@ Given an existing Directory Bag, verify that the integrity of the Bag contents.
 
 ![screen-shot](bagzc3.png)
 
+## Validate a Zip Bag 
+
+![screen-shot](bagzv1.png)
+
+![screen-shot](bagzv2.png)
+
+![screen-shot](bagzv3.png)
 
