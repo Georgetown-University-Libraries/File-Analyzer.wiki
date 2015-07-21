@@ -8,6 +8,7 @@ This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/ba
 ![](File Analyzer Image - BagIt Automation.jpg)
 
 * [[BagIt Automation]]
+* [[Bagit-automation-for-Academic-Preservation-Trust-(APTrust)]]
 
 ### Identify Digital Derivatives
 
