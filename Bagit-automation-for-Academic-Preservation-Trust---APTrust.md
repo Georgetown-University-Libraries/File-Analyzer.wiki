@@ -2,7 +2,7 @@ This rule was written to generate bag files for [Academic Preservation Trust (AP
 
 The generated bag file will conform to the [APTrust BagIt Profile](https://sites.google.com/a/aptrust.org/aptrust-wiki/technical-documentation/processing-ingest/aptrust-bagit-profile)
 
-See [[File Analyzer Image - BagIt Automation]]
+See [[Bagit automation]]
 
 ## Test Data
 
