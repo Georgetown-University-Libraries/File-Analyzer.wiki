@@ -16,6 +16,8 @@ See [[Bagit automation]]
 
 ![screen-shot](aptc3.png)
 
+![screen-shot](aptc4.png)
+
 ## Verify APT Directory Bag
 Given an existing Directory Bag, verify that the integrity of the Bag contents.
 
