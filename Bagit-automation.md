@@ -2,28 +2,22 @@ This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/ba
 
 ![](File Analyzer Image - BagIt Automation.jpg)
 
+## Test Data
+
+![screen-shot](bagtd.png)
+
 ## Verify Bag
 Given an existing Bag, verify that the integrity of the Bag contents.
-![screen-shot](bagi1.png)
+![screen-shot](bagv1.png)
 
-![screen-shot](bagi2.png)
+![screen-shot](bagv2.png)
 
+![screen-shot](bagv3.png)
 
 ## Create a Bag from an existing directory
-![screen-shot](bagi3.png)
+![screen-shot](bagc1.png)
 
-![screen-shot](bagi4.png)
+![screen-shot](bagc2.png)
 
-## TODO's
+![screen-shot](bagc3.png)
 
-### Enable the source of a bag to be any of the following options
-* Root folder
-* Subfolders of root folder
-* Files contained within root folder (matching by name)
-
-Assumption: all 3 are needed.  Currently only the root folder is supported.
-
-### Enable the creation of directory bags and zip file bags 
-Ensure that the validation task works in both instances.
-
-Assumption: directories.  Zip support would be useful to add
