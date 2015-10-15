@@ -41,3 +41,6 @@ Given an existing Directory Bag, verify that the integrity of the Bag contents.
 
 ![screen-shot](aptzv2.png)
 
+## APTrust TAR File Support
+
+https://github.com/Georgetown-University-Libraries/File-Analyzer/releases/tag/v4.0.3
