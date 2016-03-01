@@ -7,7 +7,11 @@ The Core package contains [[File Test Rule]]s and [[File Import Rule]]s
 
 [[Core Package Contents]]
 
-### Demo Package - integrated with Apache Tika (for metadata extraction), BagIt, and Marc4j
+#### Core Utils package
+The Core Utils package contains utility classes that my be re-used outside of the FileAnalyzer.
+
+### Demo Package
+_The Demo package is integrated with Apache Tika (for metadata extraction), BagIt, and Marc4j_
 The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 * that depend on external libraries
 * may not have applicability to multiple institutions
@@ -16,6 +20,11 @@ The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 [[Demo Package Contents]]
 
 [[Demo Package Contents Using Marc4j]]
+
+#### Bag Utils package
+The Bag Utils package contains utility classes that my be re-used outside of the FileAnalyzer.  The purpose of this package is to share File Analyzer logic for non-interactive use.
+
+The Bag Utils package uses BagIt and Apache Commons Cli. 
 
 ### DSpace Package - automation of [DSpace](http://www.dspace.org) ingestion tasks
 Georgetown University has successfully automated a number of DSpace ingest tasks using the File Analyzer.
