@@ -12,6 +12,7 @@ The Core Utils package contains utility classes that my be re-used outside of th
 
 ### Demo Package
 _The Demo package is integrated with Apache Tika (for metadata extraction), BagIt, and Marc4j_
+
 The Demo package contains [[File Test Rule]]s and [[File Import Rule]]s
 * that depend on external libraries
 * may not have applicability to multiple institutions
