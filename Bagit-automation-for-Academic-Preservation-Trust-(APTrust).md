@@ -4,6 +4,8 @@ The generated bag file will conform to the [APTrust BagIt Profile](https://sites
 
 See [[Bagit automation]]
 
+Note: Georgetown has developed a command line interface to the APTrust API.  See https://github.com/Georgetown-University-Libraries/APTUploadVerification
+
 ## Test Data
 
 ![screen-shot](bagtd.png)
