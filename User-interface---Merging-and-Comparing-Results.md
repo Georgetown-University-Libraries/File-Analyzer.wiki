@@ -14,5 +14,5 @@ After the merge report has been generated, you can filter for records that match
 
 The filtered results can be exported to a text file.
 
-## Demonstration Video
+## Demonstration Video (to be loaded)
 [![Demonstration Video](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
