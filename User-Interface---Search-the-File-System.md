@@ -1,7 +1,5 @@
 Return to [[User Interface Overview]]
 
-[![Demonstration Video](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
-
 The **Criteria Tab** is used to Search the File System
 
 [[overview-slide3.jpg]]
@@ -38,3 +36,6 @@ The properties vary from rule to rule.  Many rules do not require a property to 
 After the File Test completes, your results will appear on a **Results Tab**.  As multiple tasks are run, each result tab will be given a new name.  ([[User Interface - Viewing Results]])
 
 _For performance reasons, the File Analyzer presumes that directory names will not contain periods.  This assumption may be disabled from the **advanced options** tab.  The advanced options tab provides a mechanism to automatically save the results of each File Test to a delimited file.  These options should only be needed in very specific circumstances._
+
+## Demonstration Video
+[![Demonstration Video](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
