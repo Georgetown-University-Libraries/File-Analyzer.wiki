@@ -1,8 +1,8 @@
 Return to [[User Interface Overview]]
 
-The **Criteria Tab** is used to Search the File System
-
 [![Demonstration Video](https://i.ytimg.com/vi/kVi_k-HdH_4/1.jpg)](http://www.youtube.com/watch?v=kVi_k-HdH_4)
+
+The **Criteria Tab** is used to Search the File System
 
 [[overview-slide3.jpg]]
 
