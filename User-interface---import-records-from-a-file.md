@@ -1,5 +1,7 @@
 Return to [[User Interface Overview]]
 
+[![Demonstration Video](https://i.ytimg.com/vi/1I8n60ZrwHo/1.jpg)](http://www.youtube.com/watch?v=1I8n60ZrwHo)
+
 [[overview-slide6.jpg]]
 
 The Import tab allows a user to select a single file to act upon.
