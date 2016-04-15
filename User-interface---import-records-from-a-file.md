@@ -1,7 +1,5 @@
 Return to [[User Interface Overview]]
 
-[![Demonstration Video](https://i.ytimg.com/vi/1I8n60ZrwHo/1.jpg)](http://www.youtube.com/watch?v=1I8n60ZrwHo)
-
 [[overview-slide6.jpg]]
 
 The Import tab allows a user to select a single file to act upon.
@@ -27,3 +25,6 @@ For comparison purposes, the File Analyzer can generate a sequence of numbers th
 ![Screen shot](uii5.jpg)
 
 ![Screen shot](uii6.jpg)
+
+## Demonstration Video
+[![Demonstration Video](https://i.ytimg.com/vi/1I8n60ZrwHo/1.jpg)](http://www.youtube.com/watch?v=1I8n60ZrwHo)
