@@ -25,7 +25,7 @@ See [[User Interface Overview]] for user instructions.
 [[overview-slide7.jpg]]
 
 #### Demonstration Video: Merging and Comparing Results
-[![Demonstration Video](https://i.ytimg.com/vi/5zYA04P0HPk/1.jpg)](http://www.youtube.com/watch?v=5zYA04P0HPk)
+[![Demonstration Video](https://i.ytimg.com/vi/5zYA04P0HPk/default.jpg)](http://www.youtube.com/watch?v=5zYA04P0HPk)
 
 ## What is the File Analyzer?
 
