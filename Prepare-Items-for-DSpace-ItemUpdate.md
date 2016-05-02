@@ -23,3 +23,4 @@ Sample File
 
 The FileAnalyzer task "Create Item Update Folders" will read this file and construct a source directory that can be used as input to the itemupdate command.
 
+![](itemupdate.jpg)
