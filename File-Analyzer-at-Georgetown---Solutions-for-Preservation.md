@@ -5,7 +5,7 @@
 
 This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/bagit-java/) functionality through the File Analyzer.  This rule was designed for users who perform other digitization tasks using the File Analyzer.
 
-![](File Analyzer Image - BagIt Automation.jpg)
+![](File%20Analyzer%20Image%20-%20BagIt%20Automation.jpg)
 
 * [[BagIt Automation]]
 * [[Bagit-automation-for-Academic-Preservation-Trust-(APTrust)]]
@@ -14,12 +14,12 @@ This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/ba
 
 Given the set of Digital Objects, find the complete sets of derivative objects. 
 
-![](File Analyzer Image - Identify Derivatives.jpg)
+![](File%20Analyzer%20Image%20-%20Identify%20Derivatives.jpg)
 
 * [[Identify Digital Derivatives]]
 
 ### Checksum Tools
 
-![](File Analyzer Image - Checksums.jpg)
+![](File%20Analyzer%20Image%20-%20Checksums.jpg)
 
 * [[Read checksum files]] 

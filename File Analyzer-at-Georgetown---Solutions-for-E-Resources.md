@@ -6,6 +6,6 @@ An extension was added to the File Analyzer to detect (and fix where possible) n
 
 A solution was implemented for 4 COUNTER report types.
 
-![](File Analyzer Image - Counter Compliance.jpg)
+![](File%20Analyzer%20Image%20-%20Counter%20Compliance.jpg)
 
 * See [[COUNTER-Compliant-Reports]]

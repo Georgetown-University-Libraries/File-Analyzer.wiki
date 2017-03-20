@@ -2,7 +2,7 @@
 ***
 ### Report Student Hours/Pay by Department
 
-![](File Analyzer Image - Student Hours.jpg)
+![](File%20Analyzer%20Image%20-%20Student%20Hours.jpg)
 
 ![](SCHours1.png)
 

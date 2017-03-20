@@ -1,6 +1,6 @@
 Given the set of Digital Objects, find the complete sets of derivative objects. 
 
-![](File Analyzer Image - Identify Derivatives.jpg)
+![](File%20Analyzer%20Image%20-%20Identify%20Derivatives.jpg)
 
 * "GTW_brosnan_b106_e0008_1.tif"
 * "GTW_brosnan_b106_e0008_2.jpg"

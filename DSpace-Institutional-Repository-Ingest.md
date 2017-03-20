@@ -1,6 +1,6 @@
 [DSpace](http://dspace.org/) is an open-source repository platform.  The File Analyzer contains a number of rules to automate the ingestion of resources into DSpace.
 
-![](File Analyzer Image - Ingest Tools.jpg)
+![](File%20Analyzer%20Image%20-%20Ingest%20Tools.jpg)
 
 ## Ingest Automation Presentations
 * [Why Bulk Ingest Automation is Needed (Prezi)](http://prezi.com/wridwe2h0d4a/automating-dspace-folder-creation/?kw=view-wridwe2h0d4a&rc=ref-16497460)

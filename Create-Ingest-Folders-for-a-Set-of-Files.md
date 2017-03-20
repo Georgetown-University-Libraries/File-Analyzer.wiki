@@ -3,7 +3,7 @@
 ***
 
 ## Create Ingest Inventory
-![](File Analyzer Image - Ingest Tools Inventory.jpg)
+![](File%20Analyzer%20Image%20-%20Ingest%20Tools%20Inventory.jpg)
 ### Scan file system for assets to be ingested 
 ![screen shot](ingest1.jpg)
 ### Export an inventory spreadsheet and author metadata

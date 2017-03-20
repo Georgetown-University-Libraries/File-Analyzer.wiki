@@ -4,7 +4,7 @@
 
 ## Convert ETD Metadata (in DSpace) to MARC
 
-![](File Analyzer Image - Ingest Tools ETD Marc.jpg)
+![](File%20Analyzer%20Image%20-%20Ingest%20Tools%20ETD%20Marc.jpg)
 
 Using a DSpace metadata export as input, use the following task to generate MARC records.
 

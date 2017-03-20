@@ -2,7 +2,7 @@
 
 ***
 ## Generate DSpace Ingest folders from ProQuest ETD files
-![](File Analyzer Image - Ingest Tools ETD.jpg)
+![](File%20Analyzer%20Image%20-%20Ingest%20Tools%20ETD.jpg)
 ![screen shot](etd1.jpg)
 
 ![screen shot](etd2.jpg)

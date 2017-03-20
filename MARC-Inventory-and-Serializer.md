@@ -3,7 +3,7 @@
 ***
 ## MARC Inventory and Serializer
 
-![](File Analyzer Image - Marc Inventory and Serializer.jpg)
+![](File%20Analyzer%20Image%20-%20Marc%20Inventory%20and%20Serializer.jpg)
 
 * The "MARC Inventory" Importer reports Bib IDs and MD5 hash of marc records in a MARC file (.mrc or .dat)
 

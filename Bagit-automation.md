@@ -1,6 +1,6 @@
 This rule was written to provide [BagIt](https://github.com/LibraryOfCongress/bagit-java/) functionality through the File Analyzer.  This rule was designed for users who perform other digitization tasks using the File Analyzer.
 
-![](File Analyzer Image - BagIt Automation.jpg)
+![](File%20Analyzer%20Image%20-%20BagIt%20Automation.jpg)
 
 ## Test Data
 
