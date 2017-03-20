@@ -2,7 +2,7 @@
 
 The Georgetown University Library has developed File Analyzer tasks for nearly every department within the library.  Where practical, code has been made available on GitHub.  
 
-![](File Analyzer Image - Overview.jpg)
+![](File%20Analyzer%20Image%20-%20Overview.jpg)
  
 For some tasks, the code is so institution specific that the task code is impractical to share.  A narrative describing those custom solutions is outlined below.
 
