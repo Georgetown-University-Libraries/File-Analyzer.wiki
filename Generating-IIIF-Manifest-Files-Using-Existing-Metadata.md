@@ -2,4 +2,4 @@
 
 [Tutorial: Building IIIF Manifests with File Analyzer (tutorial and test data)](https://github.com/Georgetown-University-Libraries/File-Analyzer-Test-Data/blob/master/iiif/README.md)
 
-![Overview Diagram](iiif-gen.jpg)
+[[iiif-gen.jpg]]
