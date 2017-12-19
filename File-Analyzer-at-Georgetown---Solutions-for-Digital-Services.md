@@ -11,4 +11,6 @@
 The development of these tools allowed the Georgetown University Library to process a significant backlog of content that needed to be ingested into the Institutional Repository.  These processes are routinely run for new ETD's generated each semester and for each new digitization project that is completed.
 
 * See [[DSpace Institutional Repository Ingest]] 
-
+* See [[Bagit automation]]
+* See [[Bagit-automation-for-Academic-Preservation-Trust-(APTrust)]]
+* See [[Generating IIIF Manifest Files Using Existing Metadata]]
