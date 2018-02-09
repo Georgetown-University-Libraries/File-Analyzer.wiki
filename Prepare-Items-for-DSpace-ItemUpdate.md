@@ -33,7 +33,7 @@ The FileAnalyzer task "Create Item Update Folders" will read this file and const
 dspace itemupdate -e user@institution.org -s itemupdate -A -i dc.identifier.uri
 
 #### Sample Screenshot
-![](itemupdate.jpg)
+![](itemupdate.png)
 
 ## Create Item Update Folders - Delete Bitstreams 
 
@@ -49,3 +49,4 @@ Starting with an input file (csv format) containing the following fields
 dspace itemupdate -e user@institution.org -s itemupdate -D -i dc.identifier.uri
 
 #### Sample Screenshot
+![](itemupdateDel.png)
