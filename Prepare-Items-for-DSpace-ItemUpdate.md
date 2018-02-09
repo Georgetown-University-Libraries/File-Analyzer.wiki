@@ -14,12 +14,13 @@ The FileAnalyzer can be used to facilitate the creation of a sourcedir needed fo
 
 ## Create Item Update Folders - Add Bitstreams 
 
+#### Input File Description
 Starting with an input file (csv format) containing the following fields
 * Item Handle
 * File name (relative to the input file)
 * Bitstream description to assign
 
-Sample File
+#### Sample File
 
     item,FileName,Bundle,Description
     10822.1/4048,finding-aid.png,ORIGINAL,xxx
@@ -28,9 +29,23 @@ Sample File
 
 The FileAnalyzer task "Create Item Update Folders" will read this file and construct a source directory that can be used as input to the itemupdate command.
 
+#### Sample command
+dspace itemupdate -e user@institution.org -s itemupdate -A -i dc.identifier.uri
+
+#### Sample Screenshot
 ![](itemupdate.jpg)
 
 ## Create Item Update Folders - Delete Bitstreams 
+
+#### Input File Description
+
 Starting with an input file (csv format) containing the following fields
 * Item Handle
 * Bitstream Id
+
+#### Sample File
+
+#### Sample command
+dspace itemupdate -e user@institution.org -s itemupdate -D -i dc.identifier.uri
+
+#### Sample Screenshot
