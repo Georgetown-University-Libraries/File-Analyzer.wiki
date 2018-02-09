@@ -21,9 +21,10 @@ Starting with an input file (csv format) containing the following fields
 
 Sample File
 
-    collection,FileName,Description
-    10822.2/1360,150dpiGTR_COVEY_COVEY_013_017400.pdf,Dynamic View
-    10822.2/1359,150dpiGTR_COVEY_COVEY_011_025700.pdf,Dynamic View
+    item,FileName,Bundle,Description
+    10822.1/4048,finding-aid.png,ORIGINAL,xxx
+    10822.1/4048,finding-aid2.png,A,xxx
+    10822.1/4047,finding-aid.png,ORIGINAL,xxx
 
 The FileAnalyzer task "Create Item Update Folders" will read this file and construct a source directory that can be used as input to the itemupdate command.
 
