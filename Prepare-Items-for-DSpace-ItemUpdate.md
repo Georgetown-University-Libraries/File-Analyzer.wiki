@@ -1,4 +1,6 @@
-DSpace provides a command line tool **itemupdate**.  https://wiki.duraspace.org/display/DSDOC5x/Importing+and+Exporting+Items+via+Simple+Archive+Format
+DSpace provides a command line tool **itemupdate**.  
+
+https://wiki.duraspace.org/display/DSDOC3x/Updating+Items+via+Simple+Archive+Format#UpdatingItemsviaSimpleArchiveFormat-ItemUpdateCommands
 
 Here is the usage information from the itemupdate command
 
@@ -9,6 +11,8 @@ Here is the usage information from the itemupdate command
       deleting bitstreams: ItemUpdate -e jsmith@mit.edu -s sourcedir -D ORIGINAL 
 
 The FileAnalyzer can be used to facilitate the creation of a sourcedir needed for this command.
+
+## Create Item Update Folders - Add Bitstreams 
 
 Starting with an input file (csv format) containing the following fields
 * Item Handle
@@ -24,3 +28,8 @@ Sample File
 The FileAnalyzer task "Create Item Update Folders" will read this file and construct a source directory that can be used as input to the itemupdate command.
 
 ![](itemupdate.jpg)
+
+## Create Item Update Folders - Delete Bitstreams 
+Starting with an input file (csv format) containing the following fields
+* Item Handle
+* Bitstream Id
