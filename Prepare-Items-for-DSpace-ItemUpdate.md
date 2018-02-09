@@ -44,6 +44,9 @@ Starting with an input file (csv format) containing the following fields
 * Bitstream Id
 
 ### Sample File
+    10822/550477,9993
+    10822/550477,9994
+    10822/550477,9995
 
 ### Sample command
 dspace itemupdate -e user@institution.org -s itemupdate -D -i dc.identifier.uri
