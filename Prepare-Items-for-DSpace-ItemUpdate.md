@@ -18,6 +18,7 @@ The FileAnalyzer can be used to facilitate the creation of a sourcedir needed fo
 Starting with an input file (csv format) containing the following fields
 * Item Handle
 * File name (relative to the input file)
+* Bundle name
 * Bitstream description to assign
 
 ### Sample File
