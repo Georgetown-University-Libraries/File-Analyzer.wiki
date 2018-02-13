@@ -58,7 +58,7 @@ Read [[File Analyzer Stories]] describing the problems that have been solved wit
 * [[File Analyzer Component Packages]]
 * [[Installation instructions]]
 * [[File Analyzer Stories]]
-* [[Latest Features]]
+* [Latest Features](https://github.com/Georgetown-University-Libraries/File-Analyzer/releases)
 * [[User Interface Overview]]
 * [[Command Line Interface]]
 * [[Batch Processing]]
