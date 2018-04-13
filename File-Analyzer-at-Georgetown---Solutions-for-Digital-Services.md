@@ -1,6 +1,6 @@
 [[File-Analyzer-Use-Cases-at-Georgetown-University]]
 ***
-![DigitalGeorgetown](https://repository.library.georgetown.edu/themes/Mirage2/images/digitalgeorgetown-logo-small-inverted.png)
+![DigitalGeorgetown](https://repository.library.georgetown.edu/themes/ir//images/ir-logo.png)
 
 ## DSpace Institutional Repository Ingest
 
