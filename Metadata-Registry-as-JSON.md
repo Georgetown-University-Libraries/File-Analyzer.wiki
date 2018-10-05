@@ -1,6 +1,12 @@
 ### Sample DSpace Metadata Registry as JSON
 Note that the description, element, and qualifier fields are for informational purposes.
 
+This file can be requested from the DSpace REST API.  
+
+* [/rest/registries/schema](https://demo.dspace.org/rest/registries/schema)
+
+You will need to pass a header `Accept: application/json` to retrieve this data in JSON format.
+
     [  
     {  
       "prefix":"dc",
