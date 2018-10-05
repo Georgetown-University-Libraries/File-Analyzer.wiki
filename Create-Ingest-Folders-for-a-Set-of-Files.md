@@ -16,6 +16,12 @@
 ### Optionally provide an exported copy of the metadata registry (JSON format)
 Each metadata field provided will be validated against an entry in the metadata registry.
 
+This file can be requested from the DSpace REST API.
+
+/rest/registries/schema
+
+You will need to pass a header Accept: application/json to retrieve this data in JSON format.
+
 ![image](https://cloud.githubusercontent.com/assets/1111057/6398698/2c6b946a-bda2-11e4-932c-4351c6c8e6a6.png)
 
 ### Review the ingest folder assembly status
