@@ -40,6 +40,8 @@ Use the File Analyzer to prepare a DAO import file for ArchivesSpace
 
 ## Use the Harvard DAO Plugin for ArchivesSpace to create DAO objects in ArchivesSpace
 
+See https://github.com/harvard-library/aspace-import-excel
+
 The digital objects will now be accessible in the ArchivesSpace public interface.
 
 ![Sample Archival Object with DAO](eaddao4.png)
