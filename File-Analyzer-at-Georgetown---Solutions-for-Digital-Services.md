@@ -14,3 +14,4 @@ The development of these tools allowed the Georgetown University Library to proc
 * See [[Bagit automation]]
 * See [[Bagit-automation-for-Academic-Preservation-Trust-(APTrust)]]
 * See [[Generating IIIF Manifest Files Using Existing Metadata]]
+* See [[Archival Object Workflows]]
