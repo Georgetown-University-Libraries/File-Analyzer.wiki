@@ -4,7 +4,7 @@ Descriptive metadata of archival objects is created in ArchivesSpace.  That meta
 
 Once Digital Objects have been created in DSpace, links to the publicly available digital objects can be placed back into ArchivesSpace in order to facilitate hierarchical navigation of the archival resources in the ArchivesSpace public interface.
 
-(Add overview diagram)
+![Workflow Overview Diagram](EAD-to-DAO-Workflow.png)
 
 ## Export an Archival Resource as an EAD
 
