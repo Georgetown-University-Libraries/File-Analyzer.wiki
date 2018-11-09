@@ -1,6 +1,6 @@
 The Georgetown University Library has developed workflows to synchronize metadata between [DSpace](http://dspace.org) and [ArchivesSpace](http://archivesspace.org/) using File-Analyzer.
 
-Descriptive metadata of archival objects is created in ArchivesSpace.  That metadata can be exported an re-used for the presentation of Digital Objects within DSpace.
+Descriptive metadata of archival objects is created in ArchivesSpace.  That metadata can be exported and re-used for the presentation of Digital Objects within DSpace.
 
 Once Digital Objects have been created in DSpace, links to the publicly available digital objects can be placed back into ArchivesSpace in order to facilitate hierarchical navigation of the archival resources in the ArchivesSpace public interface.
 
