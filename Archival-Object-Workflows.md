@@ -6,6 +6,18 @@ Once Digital Objects have been created in DSpace, links to the publicly availabl
 
 ![Workflow Overview Diagram](EAD-to-DAO-Workflow.png)
 
+## Tools Used
+- File Analyzer (open source program developed by Georgetown’s Library IT Department) for converting ArchivesSpace EAD XML metadata into Dublin Core
+  - https://github.com/Georgetown-University-Libraries/File-Analyzer
+  - http://bit.ly/as2dspace
+- Excel and Google sheets for editing and adding to item-level Dublin Core metadata
+- DSpace ingest tools for batch uploading digital objects and their metadata
+  - https://wiki.duraspace.org/display/DSDOC6x/Importing+and+Exporting+Items+via+Simple+Archive+Format
+- DSpace report tools for exporting digital object and thumbnail URLs
+  - https://wiki.duraspace.org/display/DSDOC6x/REST+Based+Quality+Control+Reports
+- Harvard’s Excel Import Plugin for creating digital object records in ArchivesSpace
+  - https://github.com/harvard-library/aspace-import-excel
+
 ## Export an Archival Resource as an EAD
 
 ## Convert the EAD to Dublin Core Metadata
