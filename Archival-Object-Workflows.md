@@ -17,6 +17,11 @@ Once Digital Objects have been created in DSpace, links to the publicly availabl
   - https://wiki.duraspace.org/display/DSDOC6x/REST+Based+Quality+Control+Reports
 - Harvard’s Excel Import Plugin for creating digital object records in ArchivesSpace
   - https://github.com/harvard-library/aspace-import-excel
+- Sample Collections
+  - ArchivesSpace Student Catalogs Resource Page
+    - https://findingaids.library.georgetown.edu/repositories/12/resources/12157
+  - DSpace Student Catalogs Collection
+    - https://repository.library.georgetown.edu/handle/10822/1045094
 
 ## Export an Archival Resource as an EAD
 
