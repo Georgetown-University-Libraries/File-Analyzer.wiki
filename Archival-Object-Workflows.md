@@ -11,7 +11,9 @@ Once Digital Objects have been created in DSpace, links to the publicly availabl
 ## Overview Presentation
 
 - [ArchivesSpace Forum Presentation](https://docs.google.com/presentation/d/e/2PACX-1vSlHhLglSw0th0BxcjdQnuLlgjZVqvlR31bP5XnMAjrO1M_M4hzHLWO1_mmigiLN_ApMzs1Ofss_aG8/pub?start=false&loop=false&delayms=3000) by Terry Brady and Suzanne Chase, March 2019
+  - [Slide Export](ASForum.pptx)
 - [Open Repositories 2019 Presentation](https://docs.google.com/presentation/d/e/2PACX-1vS2A1lDezk1q6cXoobnZhL3iefqLmN5-VUxo1dcMGWUlt362FvYpHb2y_gY_6YdAtYmPXbRTrzNfdlX/pub?start=false&loop=false&delayms=3000) by Terry Brady, June 2019
+  - [Slide Export](OR2019-AS.pptx)
 
 ## Tools Used
 - File Analyzer (open source program developed by Georgetown’s Library IT Department) for converting ArchivesSpace EAD XML metadata into Dublin Core
